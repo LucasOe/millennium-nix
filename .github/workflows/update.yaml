@@ -23,6 +23,8 @@ jobs:
         run: nix build '.#devShells.x86_64-linux.default'
 
       - name: Update Plugins
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -xeuo pipefail
           nix develop -c nu ./update-plugins.nu
