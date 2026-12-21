@@ -24,6 +24,12 @@ in
       description = "Configuration for Millennium";
     };
 
+    themes = lib.mkOption {
+      type = lib.types.listOf lib.types.package;
+      default = [ ];
+      description = "The theme package to apply for Millennium Steam";
+    };
+
     plugins = lib.mkOption {
       type = lib.types.listOf lib.types.package;
       default = [ ];
@@ -31,17 +37,32 @@ in
     };
   };
 
-  config = lib.mkIf cfg.enable {
-    xdg.configFile."millennium/config.json" = lib.mkIf (cfg.config != { }) {
-      source = jsonFormat.generate "config.json" cfg.config;
-      force = true;
-    };
+  config = lib.mkIf cfg.enable (
+    lib.mkMerge [
+      (lib.mkIf (cfg.config != { }) {
+        xdg.configFile."millennium/config.json" = {
+          source = jsonFormat.generate "config.json" cfg.config;
+          force = true;
+        };
+      })
 
-    xdg.dataFile = lib.mkIf (cfg.plugins != [ ]) (
-      lib.mapAttrs' (name: _: {
-        name = "millennium/plugins/${name}";
-        value.source = "${mergedPlugins}/${name}";
-      }) (lib.readDir mergedPlugins)
-    );
-  };
+      (lib.mkIf (cfg.themes != [ ]) {
+        xdg.dataFile = lib.listToAttrs (
+          lib.map (theme: {
+            name = "Steam/millennium/themes/${theme.pname}";
+            value.source = theme;
+          }) cfg.themes
+        );
+      })
+
+      (lib.mkIf (cfg.plugins != [ ]) {
+        xdg.dataFile = (
+          lib.mapAttrs' (name: _: {
+            name = "millennium/plugins/${name}";
+            value.source = "${mergedPlugins}/${name}";
+          }) (lib.readDir mergedPlugins)
+        );
+      })
+    ]
+  );
 }
