@@ -16,6 +16,13 @@
         zip = ./nix/zipPlugin.nix;
         star = ./nix/starlightPlugin.nix;
       };
+
+      millenniumPlugins = lib.listToAttrs (
+        map (plugin: {
+          name = plugin.name;
+          value = pkgs.callPackage (builders.${plugin.type}) { inherit plugin; };
+        }) plugins
+      );
     in
     {
       devShells.${system}.default = pkgs.mkShell {
@@ -25,11 +32,12 @@
         ];
       };
 
-      packages.${system} = lib.listToAttrs (
-        map (plugin: {
-          name = plugin.name;
-          value = pkgs.callPackage (builders.${plugin.type}) { inherit plugin; };
-        }) plugins
-      );
+      legacyPackages.${system} = {
+        inherit millenniumPlugins;
+      };
+
+      overlays.default = final: prev: {
+        inherit millenniumPlugins;
+      };
     };
 }
