@@ -49,7 +49,10 @@
       };
 
       homeManagerModules = {
-        millennium = ./modules/home.nix;
+        millennium = {
+          imports = [ ./modules/home.nix ];
+          _module.args.millenniumPlugins = self.legacyPackages.${system}.millenniumPlugins;
+        };
         default = self.homeManagerModules.millennium;
       };
     };

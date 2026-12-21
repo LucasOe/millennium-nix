@@ -1,6 +1,7 @@
 {
   config,
   lib,
+  millenniumPlugins,
   pkgs,
   ...
 }:
@@ -16,7 +17,7 @@ let
 in
 {
   options.programs.millennium = {
-    enable = lib.mkEnableOption "Millenniu, an open-source framework for Steam Client themes and plugins";
+    enable = lib.mkEnableOption "Millennium, an open-source framework for Steam Client themes and plugins";
 
     disableUpdates = lib.mkOption {
       type = lib.types.bool;
@@ -41,6 +42,17 @@ in
       type = lib.types.listOf lib.types.package;
       default = [ ];
       description = "Millennium Steam plugins";
+    };
+
+    extensions = lib.mkOption {
+      type = lib.types.listOf (lib.types.strMatching "[a-zA-Z]{32}");
+      default = [ ];
+      description = ''
+        List of Chromium extensions for Extendium to install.
+        To find the extension ID, check its URL on the
+        [Chrome Web Store](https://chrome.google.com/webstore/category/extensions).
+      '';
+      example = lib.literalExpression ''[ "kdbmhfkmnlmbkgbabkdealhhbfhlmmon" ]'';
     };
   };
 
@@ -85,6 +97,19 @@ in
             name = "millennium/plugins/${name}";
             value.source = "${mergedPlugins}/${name}";
           }) (lib.readDir mergedPlugins)
+        );
+      })
+
+      (lib.mkIf (cfg.extensions != [ ]) {
+        programs.millennium.plugins = [ millenniumPlugins.extendium ];
+
+        xdg.dataFile = lib.listToAttrs (
+          lib.map (extension: {
+            name = "Steam/config/htmlcache/External Extensions/${extension}.json";
+            value.text = lib.toJSON {
+              external_update_url = "https://clients2.google.com/service/update2/crx";
+            };
+          }) cfg.extensions
         );
       })
     ]
