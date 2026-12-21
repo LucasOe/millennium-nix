@@ -1,0 +1,24 @@
+{
+  stdenvNoCC,
+  fetchzip,
+  plugin,
+}:
+
+stdenvNoCC.mkDerivation {
+  pname = plugin.name;
+  version = plugin.version;
+
+  src = fetchzip {
+    url = plugin.url;
+    sha256 = plugin.hash;
+  };
+
+  dontBuild = true;
+
+  installPhase = ''
+    runHook preInstall
+    mkdir -p "$out/share/millennium/plugins/$pname"
+    cp -r . "$out/share/millennium/plugins/${plugin.name}/"
+    runHook postInstall
+  '';
+}
