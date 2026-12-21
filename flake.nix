@@ -11,6 +11,7 @@
       lib = nixpkgs.lib;
 
       plugins = lib.importJSON ./latest-plugins.json;
+      themes = lib.importJSON ./latest-themes.json;
 
       builders = {
         zip = ./nix/zipPlugin.nix;
@@ -23,6 +24,13 @@
           value = pkgs.callPackage (builders.${plugin.type}) { inherit plugin; };
         }) plugins
       );
+
+      millenniumThemes = lib.listToAttrs (
+        map (theme: {
+          name = theme.name;
+          value = pkgs.callPackage ./nix/theme.nix { inherit theme; };
+        }) themes
+      );
     in
     {
       devShells.${system}.default = pkgs.mkShell {
@@ -33,11 +41,11 @@
       };
 
       legacyPackages.${system} = {
-        inherit millenniumPlugins;
+        inherit millenniumPlugins millenniumThemes;
       };
 
       overlays.default = final: prev: {
-        inherit millenniumPlugins;
+        inherit millenniumPlugins millenniumThemes;
       };
 
       homeManagerModules = {

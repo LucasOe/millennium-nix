@@ -29,6 +29,13 @@ jobs:
           set -xeuo pipefail
           nix develop -c nu ./update-plugins.nu
 
+      - name: Update Themes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -xeuo pipefail
+          nix develop -c nu ./update-themes.nu
+
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:

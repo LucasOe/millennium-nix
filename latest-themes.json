@@ -1,0 +1,282 @@
+[
+  {
+    "name": "TsukushiAria-theme",
+    "version": "b9a1a427",
+    "url": "https://github.com/1739321142/TsukushiAria-theme/archive/b9a1a427036b102502684c8f21b7b9a138454e18.tar.gz",
+    "date": "2026-12-17T08:02:43Z",
+    "hash": "sha256-Zu43d2/n3EXMfEdVXccFHAAprJnN+zNQ3bGRflxVy7k="
+  },
+  {
+    "name": "umi-asanagi-theme",
+    "version": "276bb2ef",
+    "url": "https://github.com/aaeriih/umi-asanagi-theme/archive/276bb2efedea7d5a694bd8711c472708f8d49b44.tar.gz",
+    "date": "2026-08-12T01:12:36Z",
+    "hash": "sha256-7ttNMS9jFa6PI8OELmOzm8w5Hzu7TeITsCcbBBXjU/E="
+  },
+  {
+    "name": "Steam2.0-modular",
+    "version": "4bdca7e7",
+    "url": "https://github.com/Br1Rol2/Steam2.0-modular/archive/4bdca7e7b129cfa177bc543a0961540c4df55e92.tar.gz",
+    "date": "2026-11-14T05:35:23Z",
+    "hash": "sha256-gJOAo0FoFvmw7JGEQhTd04IFAWb4Tt9kK4g4Y5zhDfE="
+  },
+  {
+    "name": "NEVKO-UI",
+    "version": "47733c96",
+    "url": "https://github.com/dotFelixan/NEVKO-UI/archive/47733c96cb6c0c3281c1d2e9b3c33ef3aa70b8e3.tar.gz",
+    "date": "2026-10-20T15:19:34Z",
+    "hash": "sha256-mPIrAI2Tz/ZzpbfkoNyUByYFU4xC8dJqnW/fIfY4d9s="
+  },
+  {
+    "name": "blueArchiveSteamSkin",
+    "version": "7255a0e4",
+    "url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/archive/7255a0e4da66cab3845adec6bc1fab999e06afe7.tar.gz",
+    "date": "2026-12-20T19:18:14Z",
+    "hash": "sha256-vATqXxwMSJwieLOpBvmKNN/bZxTtRLnu251OA8bW+PE="
+  },
+  {
+    "name": "Classic-Steam-Library",
+    "version": "7df3116c",
+    "url": "https://github.com/eyedine2/Classic-Steam-Library/archive/7df3116c0369dd7e81bb0a3f12f0b47ce49dffd2.tar.gz",
+    "date": "2026-12-19T22:32:36Z",
+    "hash": "sha256-61xCqYUOrT+0ZUPxfwERJYTHVjZjHh3b5+i5bjtABxg="
+  },
+  {
+    "name": "UltraWide",
+    "version": "045092b5",
+    "url": "https://github.com/guyonphone/UltraWide/archive/045092b59aa2ea2a249621b86c514f58d8af871d.tar.gz",
+    "date": "2026-12-21T05:01:58Z",
+    "hash": "sha256-q6vfPUcbf3IEkZLr0ddEWDdzIqSLNI6vj/hJggw58Zc="
+  },
+  {
+    "name": "Aika",
+    "version": "26203656",
+    "url": "https://github.com/hatewxb/Aika/archive/26203656466dbab31ab644fa9c425cdd2d565c85.tar.gz",
+    "date": "2026-11-02T15:59:43Z",
+    "hash": "sha256-yzNN++a4wcfXAsV/N2BgPewpqLU9MrzINePvZLW62yY="
+  },
+  {
+    "name": "MontBlack",
+    "version": "2213b297",
+    "url": "https://github.com/iBedro/MontBlack/archive/2213b29724e36c46b67d7c0721a2e7cfe26be995.tar.gz",
+    "date": "2026-09-09T20:38:00Z",
+    "hash": "sha256-ZgHqSzmxGQtjfgU2XU6lDIYgu1Y7ZL2ZkEgezWIdvFQ="
+  },
+  {
+    "name": "SteamUI-GoldenEra",
+    "version": "257ea450",
+    "url": "https://github.com/Jonius7/SteamUI-GoldenEra/archive/257ea45053b386397e482284b38c268fd61b73ce.tar.gz",
+    "date": "2026-12-18T00:39:09Z",
+    "hash": "sha256-3X18mi8LzOu6778vfIgxhSFB0Et1AhaY+5EtIvakg0Q="
+  },
+  {
+    "name": "Material-Theme",
+    "version": "af43add0",
+    "url": "https://github.com/kuska1/Material-Theme/archive/af43add06cfdfa6c2de9c25f1994af7a3f6cf59b.tar.gz",
+    "date": "2026-12-17T22:57:38Z",
+    "hash": "sha256-MCFG3F1j/3nklcwAPe+cnq/MLeqW9A6qAL2rMs3Rqbc="
+  },
+  {
+    "name": "no-more-whats-new",
+    "version": "990d8649",
+    "url": "https://github.com/lil-fluff/no-more-whats-new/archive/990d86493d2a0196ea8a6ea0e754b0d96149e74e.tar.gz",
+    "date": "2025-02-10T21:24:23Z",
+    "hash": "sha256-J7dhc7A1VvRkZHPR8Y8IgWKAmvK+kWghtqDTjNC+pDw="
+  },
+  {
+    "name": "QOL-Toggles-Steam",
+    "version": "d6001ed1",
+    "url": "https://github.com/madmaxgrey/QOL-Toggles-Steam/archive/d6001ed168451133f9992c1284dc6a2030984edb.tar.gz",
+    "date": "2025-07-31T02:02:46Z",
+    "hash": "sha256-Kh6UqjBVPqLBEzvysjV6NDJpdqIxE4LM3ck1nIK0dfw="
+  },
+  {
+    "name": "OldSteam-Theme",
+    "version": "a3471cee",
+    "url": "https://github.com/MapleAtMorning/OldSteam-Theme/archive/a3471ceecfb1605f36add2010266be0731ce4aed.tar.gz",
+    "date": "2026-12-20T21:24:01Z",
+    "hash": "sha256-dWVDyqppOph57lgQMKZwnf0P4+BiGclU1fmX9J/vFlc="
+  },
+  {
+    "name": "steam-classic-vgui",
+    "version": "5c5a7f59",
+    "url": "https://github.com/MattFor/steam-classic-vgui/archive/5c5a7f5904bab06b3e7f0ca86caa1dc3bb8eb688.tar.gz",
+    "date": "2026-12-20T04:13:33Z",
+    "hash": "sha256-rMBnZV13xmghtMrRNtRGqnvjloqGM1D6+2NnmEY+6Mk="
+  },
+  {
+    "name": "Steam-Enhanced",
+    "version": "6b196079",
+    "url": "https://github.com/NVHT/Steam-Enhanced/archive/6b19607908022729acda8a0cbcde3c58de1b7c07.tar.gz",
+    "date": "2026-12-21T08:14:55Z",
+    "hash": "sha256-cAAuiUFsZ5qW8m4xqzi7fBrTsiNgENAlLdOa8MQBOnA="
+  },
+  {
+    "name": "Steam360-Blades",
+    "version": "0db02510",
+    "url": "https://github.com/OHHIM/Steam360-Blades/archive/0db0251048b088ca448d2bac576c36e42f0c5020.tar.gz",
+    "date": "2026-12-01T03:57:46Z",
+    "hash": "sha256-irvPMJGZODX++8Z94QGmXhWgJzwzTcxpyKqnc0QkoZk="
+  },
+  {
+    "name": "ATOMS",
+    "version": "de2b6201",
+    "url": "https://github.com/Plaer1/ATOMS/archive/de2b6201ad535ff0ce85c74591d582b3a11f6f68.tar.gz",
+    "date": "2026-12-02T01:02:01Z",
+    "hash": "sha256-nOhXg6RRpItTsjYeYXuXowKiIgQYcR9Ip0U6cqvikUc="
+  },
+  {
+    "name": "steam-rice",
+    "version": "9cb5bd5e",
+    "url": "https://github.com/Plyxen/steam-rice/archive/9cb5bd5e2b3c610446c0f836509c20ceea7668ae.tar.gz",
+    "date": "2026-12-19T12:36:46Z",
+    "hash": "sha256-EcRDN6HQhv3c1vZvSiIPkoqHPPYqyZj7W34/E0jgAQg="
+  },
+  {
+    "name": "aerothemesteam",
+    "version": "8e176621",
+    "url": "https://github.com/ricewind012/aerothemesteam/archive/8e176621470fe461dd668fbe46f761768ecc49c1.tar.gz",
+    "date": "2026-06-11T18:38:28Z",
+    "hash": "sha256-NG1f0Xxs0UJL5PN7elLSsiumAs3BV2Q4nSvQR/sElwY="
+  },
+  {
+    "name": "juxtematic",
+    "version": "d8e71fdd",
+    "url": "https://github.com/ricewind012/juxtematic/archive/d8e71fdd9780583a1042ccdbd3edef41d99b1223.tar.gz",
+    "date": "2026-11-13T15:24:08Z",
+    "hash": "sha256-EqUzmsVMj+xqdL+4TPr9aCzHhDfYZC3dTpeX9eHCPNE="
+  },
+  {
+    "name": "win95-themes",
+    "version": "a4593642",
+    "url": "https://github.com/ricewind012/win95-themes/archive/a45936425ae4602a74dba341259215eb0ace04f0.tar.gz",
+    "date": "2026-12-19T09:38:17Z",
+    "hash": "sha256-isUds47aEewqD7w7vXafma3H82YVCz7JocY3Lr79qUU="
+  },
+  {
+    "name": "MetroSteam",
+    "version": "5c7d71b3",
+    "url": "https://github.com/RoseTheFlower/MetroSteam/archive/5c7d71b31d2610565c724b2246866158e5ae6ba9.tar.gz",
+    "date": "2026-12-21T07:18:41Z",
+    "hash": "sha256-0lys8kXjAHcW5nO42+EWvebN1CoH4ae/r+b+dLOoMoA="
+  },
+  {
+    "name": "Minimal-Dark-for-Steam",
+    "version": "99070b80",
+    "url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/archive/99070b80036ccff891a6a7f9e3c67870618a9fc2.tar.gz",
+    "date": "2026-12-21T08:35:34Z",
+    "hash": "sha256-Ds2tpIl4BTPtWImnY3CKEWkoPezFq3sDzHNsFlCf3Sw="
+  },
+  {
+    "name": "AeroXP",
+    "version": "7f92553b",
+    "url": "https://github.com/Sennanon87/AeroXP/archive/7f92553b91619bcece45c97a04bb08ca4180bfc0.tar.gz",
+    "date": "2026-12-20T17:03:57Z",
+    "hash": "sha256-eqy2i+1lhpZQxBRg7plKPmWLLvBjXX160N1BeC0LVws="
+  },
+  {
+    "name": "simply-dark",
+    "version": "d5fde36a",
+    "url": "https://github.com/shdwmtr/simply-dark/archive/d5fde36af9ad4d376664fad7f211e76da720bba6.tar.gz",
+    "date": "2026-10-22T03:20:43Z",
+    "hash": "sha256-OzcOckv1VunIGxkHDm+SwOD+fHgAbIXsbzigsxXFQGw="
+  },
+  {
+    "name": "graphite-steam",
+    "version": "084578a5",
+    "url": "https://github.com/sluhtie/graphite-steam/archive/084578a570a4bfdf20e4f63b6ecd8746e36f6a68.tar.gz",
+    "date": "2026-12-18T15:12:12Z",
+    "hash": "sha256-IYEcULWZpHSYSutmFXDB14BFShUKINbO9LosURZDH30="
+  },
+  {
+    "name": "Steam",
+    "version": "a4a32ec1",
+    "url": "https://github.com/SpaceTheme/Steam/archive/a4a32ec19c6597cb739cbf347bd33bf5451cb47a.tar.gz",
+    "date": "2026-11-26T15:50:15Z",
+    "hash": "sha256-bByEkrXwDqZBa0MSbUdJEFTweloxJ5N+wHxafmBCorU="
+  },
+  {
+    "name": "Lain_Steam_Theme",
+    "version": "953f4073",
+    "url": "https://github.com/SUmmerLunchhh/Lain_Steam_Theme/archive/953f40733a4d018437041638b800714813df45a1.tar.gz",
+    "date": "2026-12-16T06:41:45Z",
+    "hash": "sha256-hOtOBfPuXlP5RmLvrUDeLFI6kq5fEc2/r1KQSbGq6cA="
+  },
+  {
+    "name": "Adwaita-for-Steam",
+    "version": "8af0dd93",
+    "url": "https://github.com/tkashkin/Adwaita-for-Steam/archive/8af0dd93048dca6609e7a05ff9cd8083531be9c4.tar.gz",
+    "date": "2026-12-18T16:29:40Z",
+    "hash": "sha256-6d6LGoA2DACvMQAmN3T5Qy/fFCsKq7jGv90trTLgiQw="
+  },
+  {
+    "name": "glass-dusk",
+    "version": "86b3df1c",
+    "url": "https://github.com/Yareli0i/glass-dusk/archive/86b3df1c52e34697bf84f99d0b64e5226e331bfe.tar.gz",
+    "date": "2026-12-21T08:34:06Z",
+    "hash": "sha256-FAafCemjG5iuGcf+xZBLLSJeU2xp+usnPw1g0vqqU78="
+  },
+  {
+    "name": "Threshold-Miku-Light",
+    "version": "3a687d26",
+    "url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/archive/3a687d26a2e89dab63ebba89970bf11bebaa38ce.tar.gz",
+    "date": "2026-12-17T15:51:56Z",
+    "hash": "sha256-GJnLIR3vnyV/H5B9m48SWsM4UldgoX9nrR5602Dnn2Y="
+  },
+  {
+    "name": "steam-leimu",
+    "version": "cf0da641",
+    "url": "https://github.com/yufengOvO/steam-leimu/archive/cf0da641189233a8aa7e3059d3a91457f6c021e5.tar.gz",
+    "date": "2026-12-19T09:40:06Z",
+    "hash": "sha256-6nBbfWwwXViuCfVQUPGZo5cF1J01eyvIIYtPXiAHf9o="
+  },
+  {
+    "name": "Zehn",
+    "version": "03395e9c",
+    "url": "https://github.com/yurisuika/Zehn/archive/03395e9cf78a76b2a832e2ced351e2f7e2bb9e21.tar.gz",
+    "date": "2026-12-19T17:33:23Z",
+    "hash": "sha256-gU/axI8qbTIELGQScvnPkTHgqR3vRPcd+aiuFEJtkFw="
+  },
+  {
+    "name": "NeonInTheWoods",
+    "version": "a97cc2f1",
+    "url": "https://github.com/NotKuromi/NeonInTheWoods/archive/a97cc2f17203d8f41b4e64c32a0aa64307881500.tar.gz",
+    "date": "2026-12-18T00:05:27Z",
+    "hash": "sha256-e50jZVy9tXPxMxN+2PZuVDhIQTDrQ3OULVEYRgzBZcA="
+  },
+  {
+    "name": "xbox360-blades",
+    "version": "90c6453e",
+    "url": "https://github.com/Blade04208/xbox360-blades/archive/90c6453e7baeb676a1023d00d99e30fd66ef91e1.tar.gz",
+    "date": "2026-12-05T15:29:41Z",
+    "hash": "sha256-OstPHy3zIq8Piy+B1l5fu8HmBv7sgwCAuogADj2vKJg="
+  },
+  {
+    "name": "PlayStation-5-Theme",
+    "version": "3fdb252d",
+    "url": "https://github.com/Blackhagwag/PlayStation-5-Theme/archive/3fdb252da2263f17d98235517cd83254415743d4.tar.gz",
+    "date": "2026-12-20T23:03:31Z",
+    "hash": "sha256-J/KyS5m0FEGI3WXKDy2a6Qn6LH5I4yfLEDH/NYmNouM="
+  },
+  {
+    "name": "LCARS",
+    "version": "34dd972b",
+    "url": "https://github.com/Plaer1/LCARS/archive/34dd972b1290b9d69717a40edef11647e83a6d01.tar.gz",
+    "date": "2026-12-01T20:45:21Z",
+    "hash": "sha256-yaVkYZoGbFmZBfDMd5MihYgpC6KxNACTMmGuiWIrr6k="
+  },
+  {
+    "name": "steam-oled",
+    "version": "cd0341a9",
+    "url": "https://github.com/FalconFo/steam-oled/archive/cd0341a92545e289c2b1e233f92a554cca16af03.tar.gz",
+    "date": "2026-12-19T12:42:41Z",
+    "hash": "sha256-OUiDIGuueohq4glJDbp0O8Vh8x8/AV5T1vV+EWzDwcA="
+  },
+  {
+    "name": "lumina",
+    "version": "b4daa1ca",
+    "url": "https://github.com/Fisnetia/lumina/archive/b4daa1cabc58b1d3a830bb4d058bc32d7ac833d0.tar.gz",
+    "date": "2026-12-19T18:16:48Z",
+    "hash": "sha256-lTasCSyxIpneNtuprfnPnbzioctyV7yBO9GtzD7oQms="
+  }
+]
