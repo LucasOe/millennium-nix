@@ -59,18 +59,18 @@ in
   config = lib.mkIf cfg.enable (
     lib.mkMerge [
       (lib.mkIf cfg.disableUpdates {
-        programs.millennium.config = lib.mkDefault {
+        programs.millennium.config = {
           general = {
-            checkForMillenniumUpdates = false;
-            checkForPluginAndThemeUpdates = false;
-            onMillenniumUpdate = 0;
-            shouldShowThemePluginUpdateNotifications = false;
+            checkForMillenniumUpdates = lib.mkDefault false;
+            checkForPluginAndThemeUpdates = lib.mkDefault false;
+            onMillenniumUpdate = lib.mkDefault 0;
+            shouldShowThemePluginUpdateNotifications = lib.mkDefault false;
           };
           misc = {
-            hasShownWelcomeModal = true;
+            hasShownWelcomeModal = lib.mkDefault true;
           };
           notifications = {
-            showUpdateNotifications = false;
+            showUpdateNotifications = lib.mkDefault false;
           };
         };
       })
