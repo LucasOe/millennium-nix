@@ -8,6 +8,11 @@
 let
   cfg = config.programs.millennium;
   jsonFormat = pkgs.formats.json { };
+
+  mergedPlugins = pkgs.symlinkJoin {
+    name = "millennium-plugins";
+    paths = lib.map (plugin: "${plugin}/share/millennium/plugins") cfg.plugins;
+  };
 in
 {
   options.programs.millennium = {
@@ -32,11 +37,11 @@ in
       force = true;
     };
 
-    xdg.dataFile."millennium/plugins" = lib.mkIf (cfg.plugins != [ ]) {
-      source = pkgs.symlinkJoin {
-        name = "millennium-plugins";
-        paths = map (plugin: "${plugin}/share/millennium/plugins") cfg.plugins;
-      };
-    };
+    xdg.dataFile = lib.mkIf (cfg.plugins != [ ]) (
+      lib.mapAttrs' (name: _: {
+        name = "millennium/plugins/${name}";
+        value.source = "${mergedPlugins}/${name}";
+      }) (lib.readDir mergedPlugins)
+    );
   };
 }
