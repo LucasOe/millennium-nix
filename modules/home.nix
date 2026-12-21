@@ -18,6 +18,13 @@ in
   options.programs.millennium = {
     enable = lib.mkEnableOption "Millenniu, an open-source framework for Steam Client themes and plugins";
 
+    disableUpdates = lib.mkOption {
+      type = lib.types.bool;
+      default = true;
+      description = "Disable automatic updates for Millennium, plugins and themes";
+      example = false;
+    };
+
     config = lib.mkOption {
       type = lib.types.submodule { freeformType = jsonFormat.type; };
       default = { };
@@ -39,6 +46,23 @@ in
 
   config = lib.mkIf cfg.enable (
     lib.mkMerge [
+      (lib.mkIf cfg.disableUpdates {
+        programs.millennium.config = lib.mkDefault {
+          general = {
+            checkForMillenniumUpdates = false;
+            checkForPluginAndThemeUpdates = false;
+            onMillenniumUpdate = 0;
+            shouldShowThemePluginUpdateNotifications = false;
+          };
+          misc = {
+            hasShownWelcomeModal = true;
+          };
+          notifications = {
+            showUpdateNotifications = false;
+          };
+        };
+      })
+
       (lib.mkIf (cfg.config != { }) {
         xdg.configFile."millennium/config.json" = {
           source = jsonFormat.generate "config.json" cfg.config;
