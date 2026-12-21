@@ -17,7 +17,7 @@ def fetch_release [owner: string, repo: string] {
     let hash = to_sri (nix-prefetch-url --type sha256 --unpack $archive)
 
     return {
-        name: $repo
+        name: ($repo | str kebab-case)
         version: ($commit.sha | str substring 0..7)
         url: $archive
         date: $commit.commit.committer.date

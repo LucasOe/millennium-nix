@@ -19,7 +19,7 @@ def fetch_release [name: string, owner: string, repo: string] {
         let url = $release.assets.0.browser_download_url
         match ($url | path parse | get extension) {
             star => {
-                name: $name
+                name: ($name | str kebab-case)
                 version: $release.tag_name
                 url: $url
                 date: $release.published_at
@@ -27,7 +27,7 @@ def fetch_release [name: string, owner: string, repo: string] {
                 type: "star"
             }
             zip => {
-                name: $name
+                name: ($name | str kebab-case)
                 version: $release.tag_name
                 url: $url
                 date: $release.published_at
