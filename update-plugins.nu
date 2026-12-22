@@ -1,5 +1,10 @@
-def to_sri [hash: string] {
-    nix hash convert --hash-algo sha256 --to sri $hash
+def get_hash_fetchzip [url: string] {
+    # fetchzip may fail if the archive includes backslashes as path separators
+    try { nurl --hash --fetcher fetchzip --arg stripRoot false $url }
+}
+
+def get_hash_fetchurl [url: string] {
+    try { nurl --hash --fetcher fetchurl $url }
 }
 
 def fetch_plugins [] {
@@ -31,7 +36,7 @@ def fetch_release [name: string, owner: string, repo: string] {
                 homepage: $homepage
                 url: $url
                 date: $release.published_at
-                hash: (to_sri (nix-prefetch-url --type sha256 $url))
+                hash: (get_hash_fetchurl $url)
                 type: "star"
             }
             zip => {
@@ -40,7 +45,7 @@ def fetch_release [name: string, owner: string, repo: string] {
                 homepage: $homepage
                 url: $url
                 date: $release.published_at
-                hash: (to_sri (nix-prefetch-url --type sha256 --unpack $url))
+                hash: (get_hash_fetchzip $url)
                 type: "zip"
             }
             _ => null
@@ -49,7 +54,9 @@ def fetch_release [name: string, owner: string, repo: string] {
 }
 
 def fetch_releases [] {
-    fetch_plugins | each {|plugin| fetch_release $plugin.name $plugin.owner $plugin.repo }
+    fetch_plugins
+    | each {|plugin| fetch_release $plugin.name $plugin.owner $plugin.repo }
+    | where hash != null
 }
 
 fetch_releases | to json | save -f latest-plugins.json

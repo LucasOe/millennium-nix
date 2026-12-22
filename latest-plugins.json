@@ -5,16 +5,7 @@
     "homepage": "https://github.com/BossSloth/SteamHunter-plugin",
     "url": "https://github.com/BossSloth/SteamHunter-plugin/releases/download/v2.1.1/Achievement-Groups-plugin-2.1.1.zip",
     "date": "2026-10-16T21:27:52Z",
-    "hash": "sha256-TuX8tnR/lxhJ+UObctObHndtztMPWhkytfIKbAisn6g=",
-    "type": "zip"
-  },
-  {
-    "name": "cs2-profile-stats",
-    "version": "v0.4.5",
-    "homepage": "https://github.com/Shightrox/millennium-cs2-profile-stats",
-    "url": "https://github.com/Shightrox/millennium-cs2-profile-stats/releases/download/v0.4.5/cs2-profile-stats-v0.4.5.zip",
-    "date": "2026-08-15T00:31:38Z",
-    "hash": "sha256-LAmqDPb4XqVHJdeEWO5kW+LK6ES8cBvW/EqMeaCw5q0=",
+    "hash": "sha256-zfnsny+hnCq3ajLOe8j6xQ5BN8MDC2rqW5YuG/FOb18=",
     "type": "zip"
   },
   {
@@ -27,21 +18,12 @@
     "type": "zip"
   },
   {
-    "name": "dotastats",
-    "version": "2.0.0",
-    "homepage": "https://github.com/BambooFury/Dota-Stats",
-    "url": "https://github.com/BambooFury/Dota-Stats/releases/download/2.0.0/dotastats.v2.0.0.zip",
-    "date": "2026-03-30T15:46:28Z",
-    "hash": "sha256-3wzpH89C1Tx37vX1mwCD9NAPcF4Fp8m6X74HfTYqFfE=",
-    "type": "zip"
-  },
-  {
     "name": "extendium",
     "version": "v2.0.5",
     "homepage": "https://github.com/BossSloth/Extendium",
     "url": "https://github.com/BossSloth/Extendium/releases/download/v2.0.5/extendium-2.0.5.zip",
     "date": "2026-10-17T13:55:27Z",
-    "hash": "sha256-xLgXWSU06onhi5JACcxbTh3qrgVqtkNRco1dbvcWLtk=",
+    "hash": "sha256-oG9cR3Pn+dwvlTUQBiOiWGtu4+n0Tt7uQi6+wpxv3xc=",
     "type": "zip"
   },
   {
@@ -50,7 +32,7 @@
     "homepage": "https://github.com/BlythT/Gratitude-Millennium-Plugin",
     "url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.4.3/gratitude-for-millenium-v1.4.3.zip",
     "date": "2026-12-19T22:21:50Z",
-    "hash": "sha256-iA/DSZRHP8Vv0xUZOmKG6TXoKE7bRCBL2nM6b3Vml4E=",
+    "hash": "sha256-dZbE04hyaebE1jYbXZ3IuAbIl7i1JEWDhRXL+NmH+hs=",
     "type": "zip"
   },
   {
@@ -59,7 +41,7 @@
     "homepage": "https://github.com/jcdoll/hltb-millennium-plugin",
     "url": "https://github.com/jcdoll/hltb-millennium-plugin/releases/download/v2.3.0/hltb-for-millennium-2.3.0.zip",
     "date": "2026-11-29T22:48:54Z",
-    "hash": "sha256-OTL60eBpinffKqAVAWMwPKJKxBvf1DzSUnZY4yGuEfY=",
+    "hash": "sha256-ElHqQRqQ2e1gIjHLYGXFBY+wm4HDjQyOZ/oUIXvLtl0=",
     "type": "zip"
   },
   {
@@ -95,7 +77,7 @@
     "homepage": "https://github.com/swindlesmccoop/playercount-badge",
     "url": "https://github.com/swindlesmccoop/playercount-badge/releases/download/v1.0/playercount-badge.zip",
     "date": "2026-07-10T14:00:31Z",
-    "hash": "sha256-DIhDLoVue358KMsDG7EsjUyARxTdhjk/mQeJQgSTVlM=",
+    "hash": "sha256-eYKzzmD+2/pdhMtLMextonGjD9Svamr2DR9G6TUTvv0=",
     "type": "zip"
   },
   {
@@ -113,7 +95,7 @@
     "homepage": "https://github.com/Yohlo/protondb-library-badges",
     "url": "https://github.com/Yohlo/protondb-library-badges/releases/download/v1.0.1/protondb-library-badges-v1.0.1.zip",
     "date": "2026-10-01T23:46:06Z",
-    "hash": "sha256-TvHxDWimhL+/4vjHLeNLTy+1kfrQiK1nEKgaayV7JQo=",
+    "hash": "sha256-HkcQ6lb1X8tA28cHPviDy60NvcGfVjWNpWqWiNUN5pw=",
     "type": "zip"
   },
   {
@@ -122,7 +104,7 @@
     "homepage": "https://github.com/nyakuoff/protondb-badge",
     "url": "https://github.com/nyakuoff/protondb-badge/releases/download/v1.0.0/protondb-status-1.0.0.zip",
     "date": "2026-04-07T03:24:07Z",
-    "hash": "sha256-Pl8lYEKTCfiaVQCBF44Yn6tE5yQgw9FujMADpV4aYBo=",
+    "hash": "sha256-btnFgyKmR1IQZL3fpuWFKNTNhlhiKkCcTCW4T6fJMcg=",
     "type": "zip"
   },
   {
@@ -131,7 +113,7 @@
     "homepage": "https://github.com/Alex979/Steam-Recent-Chats-plugin",
     "url": "https://github.com/Alex979/Steam-Recent-Chats-plugin/releases/download/v0.4.1/recent-chats-0.4.1.zip",
     "date": "2026-08-21T02:58:52Z",
-    "hash": "sha256-P0YmsLY8RQ9d5E9wwxLp+55jnQB9IyANh06fMixJiyA=",
+    "hash": "sha256-nj1vqZhD33aZiLZDznIpwXPcthajGW3hbfdqLoSpaMk=",
     "type": "zip"
   },
   {
@@ -176,7 +158,7 @@
     "homepage": "https://github.com/Inceptofn/Steam-GameRenamer-Plugin",
     "url": "https://github.com/Inceptofn/Steam-GameRenamer-Plugin/releases/download/v1.0.4/GameRenamer-v1.0.4.zip",
     "date": "2026-11-18T14:54:50Z",
-    "hash": "sha256-ATN9br8IRm4GWbUj1TLZUsjKTXREt9/vHuQKInvBM8Q=",
+    "hash": "sha256-Ah2h7QChqxvV8Jge0b5QLp0CH0jx9tNafyCSRyeh1iU=",
     "type": "zip"
   },
   {
@@ -185,7 +167,7 @@
     "homepage": "https://github.com/BlafKing/steam-global-launch-options",
     "url": "https://github.com/BlafKing/steam-global-launch-options/releases/download/v1.1.0/steam-global-launch-options.zip",
     "date": "2026-02-02T04:58:02Z",
-    "hash": "sha256-0OnTDvHeT5f1an0gil3mbgneV7PHULyMj/UgBhmhoZk=",
+    "hash": "sha256-1khZZyQJ475cVHz5khy032Ln9m8DkI640nUkNsFEFnA=",
     "type": "zip"
   },
   {
@@ -212,7 +194,7 @@
     "homepage": "https://github.com/BlafKing/steam-proton-universal",
     "url": "https://github.com/BlafKing/steam-proton-universal/releases/download/v1.1.0/steam-proton-universal.zip",
     "date": "2026-02-19T04:21:22Z",
-    "hash": "sha256-23lnS2Ib8DZl6z2QuW0yEoiHol6rrfFKE1eKJv6gXlo=",
+    "hash": "sha256-i3PnsfovBL0IQ1XcVYDSd3tzKysdp38EzSwtAN+9FfI=",
     "type": "zip"
   },
   {
@@ -221,7 +203,7 @@
     "homepage": "https://github.com/wopln/Steam-Share",
     "url": "https://github.com/wopln/Steam-Share/releases/download/v1.1.0/Steam-Share-v1.1.0.zip",
     "date": "2026-07-31T16:52:46Z",
-    "hash": "sha256-tsjHGd7JqOtG+HXkvaXh9rXSz8QaZcPj9xHaumJylQk=",
+    "hash": "sha256-/N0/ZNwmnf6oUeqx8PUgC1md31Offd18vAXJ7tOXUJY=",
     "type": "zip"
   },
   {

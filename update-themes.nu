@@ -1,5 +1,5 @@
-def to_sri [hash: string] {
-    nix hash convert --hash-algo sha256 --to sri $hash
+def get_hash [url: string] {
+    nurl --hash --fetcher fetchzip $url
 }
 
 def fetch_themes [] {
@@ -16,7 +16,7 @@ def fetch_release [owner: string, repo: string] {
 
     let homepage = $"https://github.com/($owner)/($repo)"
     let archive = $"https://github.com/($owner)/($repo)/archive/($commit.sha).tar.gz"
-    let hash = to_sri (nix-prefetch-url --type sha256 --unpack $archive)
+    let hash = (get_hash $archive)
 
     return {
         name: ($repo | str kebab-case)
