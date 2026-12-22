@@ -11,6 +11,7 @@ stdenvNoCC.mkDerivation {
   src = fetchzip {
     url = plugin.url;
     sha256 = plugin.hash;
+    stripRoot = false;
   };
 
   dontBuild = true;
