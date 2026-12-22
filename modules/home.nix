@@ -9,6 +9,11 @@
 let
   cfg = config.programs.millennium;
   jsonFormat = pkgs.formats.json { };
+
+  mergedPlugins = pkgs.symlinkJoin {
+    name = "millennium-plugins";
+    paths = lib.map (plugin: "${plugin}/share/millennium/plugins") cfg.plugins;
+  };
 in
 {
   options.programs.millennium = {
@@ -87,22 +92,12 @@ in
       })
 
       (lib.mkIf (cfg.plugins != [ ]) {
-        # Copy files instead of symlinking because Extendium expects a writable directory
-        home.activation.millenniumPlugins = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-          pluginsDir="${config.xdg.dataHome}/millennium/plugins"
-          mkdir -p "$pluginsDir"
-
-          ${lib.concatMapStringsSep "\n" (plugin: ''
-            for entry in ${plugin}/share/millennium/plugins/*; do
-              [ -e "$entry" ] || continue
-
-              name="$(basename "$entry")"
-              rm -rf "$pluginsDir/$name"
-              cp -r "$entry" "$pluginsDir/$name"
-              chmod -R u+w "$pluginsDir/$name"
-            done
-          '') cfg.plugins}
-        '';
+        xdg.dataFile = (
+          lib.mapAttrs' (name: _: {
+            name = "millennium/plugins/${name}";
+            value.source = "${mergedPlugins}/${name}";
+          }) (lib.readDir mergedPlugins)
+        );
       })
 
       (lib.mkIf (cfg.extensions != [ ]) {
