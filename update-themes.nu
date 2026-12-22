@@ -5,9 +5,10 @@ def to_sri [hash: string] {
 def fetch_themes [] {
     http get "https://raw.githubusercontent.com/SteamClientHomebrew/ThemeDatabase/refs/heads/main/metadata.json"
     | get themes
+    | sort-by repo --ignore-case
 }
 
-# https://docs.github.com/en/rest/releases/releases#list-releases
+# https://docs.github.com/en/rest/commits/commits#list-commits
 def fetch_release [owner: string, repo: string] {
     let commit = gh api $"/repos/($owner)/($repo)/commits"
     | from json

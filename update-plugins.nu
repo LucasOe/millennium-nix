@@ -1,9 +1,14 @@
+def to_sri [hash: string] {
+    nix hash convert --hash-algo sha256 --to sri $hash
+}
+
 def fetch_plugins [] {
     http get "https://raw.githubusercontent.com/SteamClientHomebrew/PluginDatabase/refs/heads/main/.gitmodules"
     | git config list --file -
     | lines
     | parse 'submodule.plugins/{name}.url=https://github.com/{owner}/{repo}'
     | update repo { str replace '.git' '' }
+    | sort-by name --ignore-case
 }
 
 # https://docs.github.com/en/rest/releases/releases#list-releases
@@ -23,7 +28,7 @@ def fetch_release [name: string, owner: string, repo: string] {
                 version: $release.tag_name
                 url: $url
                 date: $release.published_at
-                hash: (nix-prefetch-url --type sha256 $url)
+                hash: (to_sri (nix-prefetch-url --type sha256 $url))
                 type: "star"
             }
             zip => {
@@ -31,7 +36,7 @@ def fetch_release [name: string, owner: string, repo: string] {
                 version: $release.tag_name
                 url: $url
                 date: $release.published_at
-                hash: (nix-prefetch-url --type sha256 --unpack $url)
+                hash: (to_sri (nix-prefetch-url --type sha256 --unpack $url))
                 type: "zip"
             }
             _ => null
