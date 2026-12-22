@@ -57,19 +57,19 @@
   },
   {
     "name": "glass-dusk",
-    "version": "e75e59a4",
+    "version": "bc306a23",
     "homepage": "https://github.com/Yareli0i/glass-dusk",
-    "url": "https://github.com/Yareli0i/glass-dusk/archive/e75e59a4325da1edf197f18a1ff5f99be13fbcff.tar.gz",
-    "date": "2026-12-22T10:17:31Z",
-    "hash": "sha256-66AqGumUf47ZUYK22eBfs7lWrMGLrXXorpAV1uW6pvs="
+    "url": "https://github.com/Yareli0i/glass-dusk/archive/bc306a231b0116714583c7006f4f5e1d5b65b455.tar.gz",
+    "date": "2026-12-22T18:12:41Z",
+    "hash": "sha256-mWA3Fpwk6J/vQW8Ud4t2upYR0gHx58C8vB3pdiEctXY="
   },
   {
     "name": "graphite-steam",
-    "version": "084578a5",
+    "version": "05908c3e",
     "homepage": "https://github.com/sluhtie/graphite-steam",
-    "url": "https://github.com/sluhtie/graphite-steam/archive/084578a570a4bfdf20e4f63b6ecd8746e36f6a68.tar.gz",
-    "date": "2026-12-18T15:12:12Z",
-    "hash": "sha256-IYEcULWZpHSYSutmFXDB14BFShUKINbO9LosURZDH30="
+    "url": "https://github.com/sluhtie/graphite-steam/archive/05908c3ef7c519d9876edbed4dfb081a7b851a91.tar.gz",
+    "date": "2026-12-22T20:56:51Z",
+    "hash": "sha256-X43bI1GYJCQF+iOFmNk6uPA/lQBww5orDzsmZ1SYf18="
   },
   {
     "name": "juxtematic",
@@ -313,10 +313,10 @@
   },
   {
     "name": "zehn",
-    "version": "2f532384",
+    "version": "3ed4b98a",
     "homepage": "https://github.com/yurisuika/Zehn",
-    "url": "https://github.com/yurisuika/Zehn/archive/2f53238401312372783908d45529b96614a9322a.tar.gz",
-    "date": "2026-12-21T21:40:15Z",
-    "hash": "sha256-0MxHmJ30S2549EnoIVmfBrNMofxj3KFtD13HSHxT4Ic="
+    "url": "https://github.com/yurisuika/Zehn/archive/3ed4b98a2fe41329e1fa4d4bb595c5610a493668.tar.gz",
+    "date": "2026-12-22T21:12:37Z",
+    "hash": "sha256-FFDValwXV9cIGBUrK5AxcAIqTLvVB0k2VzU0XAdiDhw="
   }
 ]
