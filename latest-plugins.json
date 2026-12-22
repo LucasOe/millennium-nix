@@ -1,5 +1,32 @@
 [
   {
+    "name": "achievement-groups",
+    "version": "v2.1.1",
+    "homepage": "https://github.com/BossSloth/SteamHunter-plugin",
+    "url": "https://github.com/BossSloth/SteamHunter-plugin/releases/download/v2.1.1/Achievement-Groups-plugin-2.1.1.zip",
+    "date": "2026-10-16T21:27:52Z",
+    "hash": "sha256-zfnsny+hnCq3ajLOe8j6xQ5BN8MDC2rqW5YuG/FOb18=",
+    "type": "zip"
+  },
+  {
+    "name": "csstats-extension",
+    "version": "v1.1.3",
+    "homepage": "https://github.com/TOR968/csstats-extension",
+    "url": "https://github.com/TOR968/csstats-extension/releases/download/v1.1.3/csstats-extension-v1.1.3.zip",
+    "date": "2026-08-01T18:11:41Z",
+    "hash": "sha256-Rk2xRorJepcVsMfURFoADp5uP8nYVY9ZS5lqZTniylY=",
+    "type": "zip"
+  },
+  {
+    "name": "extendium",
+    "version": "v2.0.5",
+    "homepage": "https://github.com/BossSloth/Extendium",
+    "url": "https://github.com/BossSloth/Extendium/releases/download/v2.0.5/extendium-2.0.5.zip",
+    "date": "2026-10-17T13:55:27Z",
+    "hash": "sha256-oG9cR3Pn+dwvlTUQBiOiWGtu4+n0Tt7uQi6+wpxv3xc=",
+    "type": "zip"
+  },
+  {
     "name": "game-theme-song",
     "version": "v2.4.2",
     "homepage": "https://github.com/BambooFury/Game-Theme-Song",
@@ -7,6 +34,60 @@
     "date": "2026-12-19T17:28:37Z",
     "hash": "sha256-47uZ/UzWiPruA0rJY12mXGalvQu3BDp0t2i8rF0JUn8=",
     "type": "star"
+  },
+  {
+    "name": "gratitude",
+    "version": "v1.4.3",
+    "homepage": "https://github.com/BlythT/Gratitude-Millennium-Plugin",
+    "url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.4.3/gratitude-for-millenium-v1.4.3.zip",
+    "date": "2026-12-19T22:21:50Z",
+    "hash": "sha256-dZbE04hyaebE1jYbXZ3IuAbIl7i1JEWDhRXL+NmH+hs=",
+    "type": "zip"
+  },
+  {
+    "name": "hltb-millennium-plugin",
+    "version": "v2.3.0",
+    "homepage": "https://github.com/jcdoll/hltb-millennium-plugin",
+    "url": "https://github.com/jcdoll/hltb-millennium-plugin/releases/download/v2.3.0/hltb-for-millennium-2.3.0.zip",
+    "date": "2026-11-29T22:48:54Z",
+    "hash": "sha256-ElHqQRqQ2e1gIjHLYGXFBY+wm4HDjQyOZ/oUIXvLtl0=",
+    "type": "zip"
+  },
+  {
+    "name": "leetify-extension",
+    "version": "v2.2.3",
+    "homepage": "https://github.com/TOR968/leetify-extension",
+    "url": "https://github.com/TOR968/leetify-extension/releases/download/v2.2.3/leetify-extension-v2.2.3.zip",
+    "date": "2026-08-01T18:11:36Z",
+    "hash": "sha256-wDcDEtWljFAXyh+MmKqfUyd4UxmWKn9lR6HYlC0dlkI=",
+    "type": "zip"
+  },
+  {
+    "name": "millennium-faceit-stats",
+    "version": "release-v1.0.1-millennium",
+    "homepage": "https://github.com/alowave/millennium-faceit-stats",
+    "url": "https://github.com/alowave/millennium-faceit-stats/releases/download/release-v1.0.1-millennium/alowave.faceit_stats-v1.0.1.zip",
+    "date": "2025-02-08T04:01:37Z",
+    "hash": "sha256-UqmiEWO5YhbuMBvKUNp0XXTmLEpyDyOF5XTWbcnnlNs=",
+    "type": "zip"
+  },
+  {
+    "name": "non-steam-playtimes",
+    "version": "v2.0.3",
+    "homepage": "https://github.com/k0d13/steam-non-steam-playtimes",
+    "url": "https://github.com/k0d13/steam-non-steam-playtimes/releases/download/v2.0.3/non-steam-playtimes-2.0.3.zip",
+    "date": "2026-08-16T05:52:27Z",
+    "hash": "sha256-O5f63HPaIEKTDvXAdD2ZxJmFyyJUU1/k7UFk6V4Htyw=",
+    "type": "zip"
+  },
+  {
+    "name": "playercount-badge",
+    "version": "v1.0",
+    "homepage": "https://github.com/swindlesmccoop/playercount-badge",
+    "url": "https://github.com/swindlesmccoop/playercount-badge/releases/download/v1.0/playercount-badge.zip",
+    "date": "2026-07-10T14:00:31Z",
+    "hash": "sha256-eYKzzmD+2/pdhMtLMextonGjD9Svamr2DR9G6TUTvv0=",
+    "type": "zip"
   },
   {
     "name": "protondb",
@@ -18,6 +99,42 @@
     "type": "star"
   },
   {
+    "name": "protondb-library-badges",
+    "version": "v1.0.1",
+    "homepage": "https://github.com/Yohlo/protondb-library-badges",
+    "url": "https://github.com/Yohlo/protondb-library-badges/releases/download/v1.0.1/protondb-library-badges-v1.0.1.zip",
+    "date": "2026-10-01T23:46:06Z",
+    "hash": "sha256-HkcQ6lb1X8tA28cHPviDy60NvcGfVjWNpWqWiNUN5pw=",
+    "type": "zip"
+  },
+  {
+    "name": "protondb-status",
+    "version": "v1.0.0",
+    "homepage": "https://github.com/nyakuoff/protondb-badge",
+    "url": "https://github.com/nyakuoff/protondb-badge/releases/download/v1.0.0/protondb-status-1.0.0.zip",
+    "date": "2026-04-07T03:24:07Z",
+    "hash": "sha256-btnFgyKmR1IQZL3fpuWFKNTNhlhiKkCcTCW4T6fJMcg=",
+    "type": "zip"
+  },
+  {
+    "name": "recent-chats",
+    "version": "v0.4.1",
+    "homepage": "https://github.com/Alex979/Steam-Recent-Chats-plugin",
+    "url": "https://github.com/Alex979/Steam-Recent-Chats-plugin/releases/download/v0.4.1/recent-chats-0.4.1.zip",
+    "date": "2026-08-21T02:58:52Z",
+    "hash": "sha256-nj1vqZhD33aZiLZDznIpwXPcthajGW3hbfdqLoSpaMk=",
+    "type": "zip"
+  },
+  {
+    "name": "rss-feed-in-whats-new",
+    "version": "v1.0.5",
+    "homepage": "https://github.com/diemonic1/RSS-feed-in-whats-new",
+    "url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/download/v1.0.5/v1.0.5.zip",
+    "date": "2026-12-17T11:29:14Z",
+    "hash": "sha256-AYaN4zyVLjnZbLcn5YWedI1QgGE83GQ09IWJYsiXDMg=",
+    "type": "zip"
+  },
+  {
     "name": "size-on-disk",
     "version": "v1.4.1",
     "homepage": "https://github.com/k0d13/steam-size-on-disk",
@@ -25,6 +142,78 @@
     "date": "2026-12-18T22:32:08Z",
     "hash": "sha256-35jlUB+FdeRrXLF32UnjISi3JQl/gcuMtRydiIeOPuA=",
     "type": "star"
+  },
+  {
+    "name": "steam-collections-plus",
+    "version": "dev-9852f7ef4487add4415411f214f2bcf62fbc1440",
+    "homepage": "https://github.com/luthor112/steam-collections-plus",
+    "url": "https://github.com/luthor112/steam-collections-plus/releases/download/dev-9852f7ef4487add4415411f214f2bcf62fbc1440/steam-collections-plus.zip",
+    "date": "2026-11-01T16:59:57Z",
+    "hash": "sha256-yDfFE+waRgLnEN0YfNa7JPclTYNOPPWHnmz75ZGkxi8=",
+    "type": "zip"
+  },
+  {
+    "name": "steam-easygrid",
+    "version": "dev-0f4acb60b674f571608fee971e5c58b5fd0f1cc5",
+    "homepage": "https://github.com/luthor112/steam-easygrid",
+    "url": "https://github.com/luthor112/steam-easygrid/releases/download/dev-0f4acb60b674f571608fee971e5c58b5fd0f1cc5/steam-easygrid.zip",
+    "date": "2026-11-19T21:52:38Z",
+    "hash": "sha256-Bbel5ea5+cLVIc9K2b4TztmtAv202aLbu1/etEQnwhg=",
+    "type": "zip"
+  },
+  {
+    "name": "steam-game-renamer-plugin",
+    "version": "v1.0.4",
+    "homepage": "https://github.com/Inceptofn/Steam-GameRenamer-Plugin",
+    "url": "https://github.com/Inceptofn/Steam-GameRenamer-Plugin/releases/download/v1.0.4/GameRenamer-v1.0.4.zip",
+    "date": "2026-11-18T14:54:50Z",
+    "hash": "sha256-Ah2h7QChqxvV8Jge0b5QLp0CH0jx9tNafyCSRyeh1iU=",
+    "type": "zip"
+  },
+  {
+    "name": "steam-global-launch-options",
+    "version": "v1.1.0",
+    "homepage": "https://github.com/BlafKing/steam-global-launch-options",
+    "url": "https://github.com/BlafKing/steam-global-launch-options/releases/download/v1.1.0/steam-global-launch-options.zip",
+    "date": "2026-02-02T04:58:02Z",
+    "hash": "sha256-1khZZyQJ475cVHz5khy032Ln9m8DkI640nUkNsFEFnA=",
+    "type": "zip"
+  },
+  {
+    "name": "steam-librarian",
+    "version": "dev-544052c876b4e74e598f2f34552084652a58ead6",
+    "homepage": "https://github.com/luthor112/steam-librarian",
+    "url": "https://github.com/luthor112/steam-librarian/releases/download/dev-544052c876b4e74e598f2f34552084652a58ead6/steam-librarian.zip",
+    "date": "2026-12-10T21:09:28Z",
+    "hash": "sha256-ihm/7DjMM4/WAOg0agr+yXVlJbmVzLEw0eB2d4Zxm0s=",
+    "type": "zip"
+  },
+  {
+    "name": "steam-logo-pos",
+    "version": "dev-ac56b6a3bfec552d6289531dcee814f4e51c1795",
+    "homepage": "https://github.com/luthor112/steam-logo-pos",
+    "url": "https://github.com/luthor112/steam-logo-pos/releases/download/dev-ac56b6a3bfec552d6289531dcee814f4e51c1795/steam-logo-pos.zip",
+    "date": "2026-11-01T16:55:34Z",
+    "hash": "sha256-owFjumqDYn3kX08tT2dDq93mg6SBwcdvM3m7r1myI/A=",
+    "type": "zip"
+  },
+  {
+    "name": "steam-proton-universal",
+    "version": "v1.1.0",
+    "homepage": "https://github.com/BlafKing/steam-proton-universal",
+    "url": "https://github.com/BlafKing/steam-proton-universal/releases/download/v1.1.0/steam-proton-universal.zip",
+    "date": "2026-02-19T04:21:22Z",
+    "hash": "sha256-i3PnsfovBL0IQ1XcVYDSd3tzKysdp38EzSwtAN+9FfI=",
+    "type": "zip"
+  },
+  {
+    "name": "steam-share",
+    "version": "v1.1.0",
+    "homepage": "https://github.com/wopln/Steam-Share",
+    "url": "https://github.com/wopln/Steam-Share/releases/download/v1.1.0/Steam-Share-v1.1.0.zip",
+    "date": "2026-07-31T16:52:46Z",
+    "hash": "sha256-/N0/ZNwmnf6oUeqx8PUgC1md31Offd18vAXJ7tOXUJY=",
+    "type": "zip"
   },
   {
     "name": "steam-taskbar-progress",
