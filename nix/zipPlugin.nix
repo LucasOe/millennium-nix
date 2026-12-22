@@ -18,15 +18,17 @@ stdenvNoCC.mkDerivation {
 
   installPhase = ''
     runHook preInstall
-    mkdir -p "$out/share/millennium/plugins/$pname"
+
+    files=(*)
+    source="."
 
     # Strip the root if it's a single directory
-    files=(*)
     if [ "''${#files[@]}" -eq 1 ] && [ -d "''${files[0]}" ]; then
-      cp -r "''${files[0]}"/* "$out/share/millennium/plugins/$pname/"
-    else
-      cp -r . "$out/share/millennium/plugins/$pname/"
+      source="''${files[0]}"
     fi
+
+    mkdir -p "$out/share/millennium/plugins/${plugin.name}"
+    cp -r "$source/." "$out/share/millennium/plugins/${plugin.name}/"
 
     runHook postInstall
   '';
