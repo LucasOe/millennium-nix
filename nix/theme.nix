@@ -20,4 +20,9 @@ stdenvNoCC.mkDerivation {
     cp -r . $out
     runHook postInstall
   '';
+
+  meta = {
+    homepage = theme.homepage;
+    platforms = [ "x86_64-linux" ];
+  };
 }

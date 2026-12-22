@@ -21,11 +21,14 @@ def fetch_release [name: string, owner: string, repo: string] {
     )
 
     if ($release.assets? | is-not-empty) {
+        let homepage = $"https://github.com/($owner)/($repo)"
         let url = $release.assets.0.browser_download_url
+
         match ($url | path parse | get extension) {
             star => {
                 name: ($name | str kebab-case)
                 version: $release.tag_name
+                homepage: $homepage
                 url: $url
                 date: $release.published_at
                 hash: (to_sri (nix-prefetch-url --type sha256 $url))
@@ -34,6 +37,7 @@ def fetch_release [name: string, owner: string, repo: string] {
             zip => {
                 name: ($name | str kebab-case)
                 version: $release.tag_name
+                homepage: $homepage
                 url: $url
                 date: $release.published_at
                 hash: (to_sri (nix-prefetch-url --type sha256 --unpack $url))

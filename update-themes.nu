@@ -14,12 +14,14 @@ def fetch_release [owner: string, repo: string] {
     | from json
     | first
 
+    let homepage = $"https://github.com/($owner)/($repo)"
     let archive = $"https://github.com/($owner)/($repo)/archive/($commit.sha).tar.gz"
     let hash = to_sri (nix-prefetch-url --type sha256 --unpack $archive)
 
     return {
         name: ($repo | str kebab-case)
         version: ($commit.sha | str substring 0..7)
+        homepage: $homepage
         url: $archive
         date: $commit.commit.committer.date
         hash: $hash

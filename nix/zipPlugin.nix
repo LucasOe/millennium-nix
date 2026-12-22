@@ -21,4 +21,9 @@ stdenvNoCC.mkDerivation {
     cp -r . "$out/share/millennium/plugins/${plugin.name}/"
     runHook postInstall
   '';
+
+  meta = {
+    homepage = plugin.homepage;
+    platforms = [ "x86_64-linux" ];
+  };
 }
