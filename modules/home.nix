@@ -101,7 +101,15 @@ in
       })
 
       (lib.mkIf (cfg.extensions != [ ]) {
-        programs.millennium.plugins = [ millenniumPlugins.extendium ];
+        programs.millennium.plugins = [
+          # Skip installing the helper extension.
+          # Installation fails because the plugin directory is not writable.
+          (millenniumPlugins.extendium.overrideAttrs (old: {
+            postInstall = (old.postInstall or "") + ''
+              echo '{ "ignoreRequirement": true }' > $out/share/millennium/plugins/extendium/install-state.json
+            '';
+          }))
+        ];
 
         xdg.dataFile = lib.listToAttrs (
           lib.map (extension: {
