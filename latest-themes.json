@@ -65,11 +65,11 @@
   },
   {
     "name": "graphite-steam",
-    "version": "05908c3e",
+    "version": "ce03251f",
     "homepage": "https://github.com/sluhtie/graphite-steam",
-    "url": "https://github.com/sluhtie/graphite-steam/archive/05908c3ef7c519d9876edbed4dfb081a7b851a91.tar.gz",
-    "date": "2026-12-22T20:56:51Z",
-    "hash": "sha256-X43bI1GYJCQF+iOFmNk6uPA/lQBww5orDzsmZ1SYf18="
+    "url": "https://github.com/sluhtie/graphite-steam/archive/ce03251ffa808926929dc5e08c58d8ea3c73d0ed.tar.gz",
+    "date": "2026-12-22T22:27:36Z",
+    "hash": "sha256-I74O6tce1plCa1dBwLFiMVxe3mYizKZBLfptCRTcUd0="
   },
   {
     "name": "juxtematic",
@@ -313,10 +313,10 @@
   },
   {
     "name": "zehn",
-    "version": "3ed4b98a",
+    "version": "36abd354",
     "homepage": "https://github.com/yurisuika/Zehn",
-    "url": "https://github.com/yurisuika/Zehn/archive/3ed4b98a2fe41329e1fa4d4bb595c5610a493668.tar.gz",
-    "date": "2026-12-22T21:12:37Z",
-    "hash": "sha256-FFDValwXV9cIGBUrK5AxcAIqTLvVB0k2VzU0XAdiDhw="
+    "url": "https://github.com/yurisuika/Zehn/archive/36abd354dc202b557ab02268ab8d3a8eb91f00d4.tar.gz",
+    "date": "2026-12-23T02:41:14Z",
+    "hash": "sha256-PNGgR9tNa/9PTcyvs5E6ycqnNOTIqE0B5f/m/rGqHUA="
   }
 ]
