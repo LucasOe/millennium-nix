@@ -18,6 +18,15 @@
     "type": "zip"
   },
   {
+    "name": "custom-buttons",
+    "version": "v1.1.1",
+    "homepage": "https://github.com/diemonic1/Custom-buttons",
+    "url": "https://github.com/diemonic1/Custom-buttons/releases/download/v1.1.1/Custom-buttons.star",
+    "date": "2026-12-17T12:26:16Z",
+    "hash": "sha256-zOK3gtTqbp39Qu4KDoVg+gIShiU4Mvxs3pBvPo039Tc=",
+    "type": "star"
+  },
+  {
     "name": "extendium",
     "version": "v2.0.5",
     "homepage": "https://github.com/BossSloth/Extendium",

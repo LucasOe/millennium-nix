@@ -57,19 +57,19 @@
   },
   {
     "name": "glass-dusk",
-    "version": "bc306a23",
+    "version": "e8f62723",
     "homepage": "https://github.com/Yareli0i/glass-dusk",
-    "url": "https://github.com/Yareli0i/glass-dusk/archive/bc306a231b0116714583c7006f4f5e1d5b65b455.tar.gz",
-    "date": "2026-12-22T18:12:41Z",
-    "hash": "sha256-mWA3Fpwk6J/vQW8Ud4t2upYR0gHx58C8vB3pdiEctXY="
+    "url": "https://github.com/Yareli0i/glass-dusk/archive/e8f62723bb6ffbadec9ddd387e7a130b3ccdcc46.tar.gz",
+    "date": "2026-12-23T07:28:38Z",
+    "hash": "sha256-DVIS4JQPfe8sgZmq7scGKL8y3PYw2SyIf1Xf+LElSCk="
   },
   {
     "name": "graphite-steam",
-    "version": "ce03251f",
+    "version": "fff37018",
     "homepage": "https://github.com/sluhtie/graphite-steam",
-    "url": "https://github.com/sluhtie/graphite-steam/archive/ce03251ffa808926929dc5e08c58d8ea3c73d0ed.tar.gz",
-    "date": "2026-12-22T22:27:36Z",
-    "hash": "sha256-I74O6tce1plCa1dBwLFiMVxe3mYizKZBLfptCRTcUd0="
+    "url": "https://github.com/sluhtie/graphite-steam/archive/fff370187273a949611b532ee84d20d398e00fa4.tar.gz",
+    "date": "2026-12-23T15:27:06Z",
+    "hash": "sha256-48elF47MdQyHuFXDmDiIyYyJUnIBsv/2eq2IDbPPSso="
   },
   {
     "name": "juxtematic",
@@ -97,11 +97,11 @@
   },
   {
     "name": "lumina",
-    "version": "6ef3a56f",
+    "version": "07764b97",
     "homepage": "https://github.com/Fisnetia/lumina",
-    "url": "https://github.com/Fisnetia/lumina/archive/6ef3a56fbe0076cee19e35c6f8c08741b21af22d.tar.gz",
-    "date": "2026-12-21T16:04:08Z",
-    "hash": "sha256-Q9N7zgO2NEowBCtKiA1wqTFz3J6tWGqPxWsDuy+FBPQ="
+    "url": "https://github.com/Fisnetia/lumina/archive/07764b9793993f15d71bc59694275044fd82aa48.tar.gz",
+    "date": "2026-12-24T03:01:11Z",
+    "hash": "sha256-KOydJ9+9V1DcEalAY+rrS/q4YO/4HX8eIX62an0CnEM="
   },
   {
     "name": "material-theme",
@@ -121,11 +121,11 @@
   },
   {
     "name": "minimal-dark-for-steam",
-    "version": "384e8d4e",
+    "version": "c424fd3e",
     "homepage": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam",
-    "url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/archive/384e8d4eae6e2c64fc3dce8560e8db950d787be8.tar.gz",
-    "date": "2026-12-22T10:33:19Z",
-    "hash": "sha256-ZEpLI0HW25HVC0AzlnRPJ0ICdGOQyAiTLfgYJ3cPCus="
+    "url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/archive/c424fd3e6269ebb68189b973dbfb2c1b3264e3fd.tar.gz",
+    "date": "2026-12-23T16:05:35Z",
+    "hash": "sha256-0CQ21wm5qs23Kl54GkUrM0nNr08vZsdyUxaI+ev5lHc="
   },
   {
     "name": "mont-black",
@@ -168,6 +168,14 @@
     "hash": "sha256-dWVDyqppOph57lgQMKZwnf0P4+BiGclU1fmX9J/vFlc="
   },
   {
+    "name": "penumbra",
+    "version": "9f30f9d0",
+    "homepage": "https://github.com/nonsonoAxel/Penumbra",
+    "url": "https://github.com/nonsonoAxel/Penumbra/archive/9f30f9d0151d3f10f91bb3a0b75da1b92ba949b4.tar.gz",
+    "date": "2026-12-23T21:18:44Z",
+    "hash": "sha256-zYA7O4WooJh+4VU8I2bHtW/yt5BRORTOAc5sED5XYr0="
+  },
+  {
     "name": "play-station-5-theme",
     "version": "7a3bb16d",
     "homepage": "https://github.com/Blackhagwag/PlayStation-5-Theme",
@@ -193,11 +201,11 @@
   },
   {
     "name": "steam",
-    "version": "d7fff4b3",
+    "version": "bc5878c1",
     "homepage": "https://github.com/SpaceTheme/Steam",
-    "url": "https://github.com/SpaceTheme/Steam/archive/d7fff4b39993f7a82e9d7b319028e54b1e9ade5d.tar.gz",
-    "date": "2026-12-22T04:57:10Z",
-    "hash": "sha256-Dpl3us9MH5xf2HfkjOzdlG0C4Y874sVrhUCCNm/aHrE="
+    "url": "https://github.com/SpaceTheme/Steam/archive/bc5878c12d97bbf43103ff08f4c5b283ad128920.tar.gz",
+    "date": "2026-12-23T10:18:30Z",
+    "hash": "sha256-w/WVmeA2Zy2ckY5SKevQnfRlRyTBZsHj0KtTx/rNIDU="
   },
   {
     "name": "steam-classic-vgui",
@@ -209,11 +217,11 @@
   },
   {
     "name": "steam-enhanced",
-    "version": "d52960e2",
+    "version": "0cdb8d78",
     "homepage": "https://github.com/NVHT/Steam-Enhanced",
-    "url": "https://github.com/NVHT/Steam-Enhanced/archive/d52960e2519aa8e32e9f833836536d76d994d34b.tar.gz",
-    "date": "2026-12-22T13:56:16Z",
-    "hash": "sha256-ECC9oSkg21mp6lnwE74Bmv2HurbQKDt5Vx/ke0nuBtA="
+    "url": "https://github.com/NVHT/Steam-Enhanced/archive/0cdb8d78d7759547f02b3deae9e9d05a992c283a.tar.gz",
+    "date": "2026-12-23T15:24:29Z",
+    "hash": "sha256-CEFknffEmWuzpxmgz7Y52hX9n6sFy04ctcFH4GitClI="
   },
   {
     "name": "steam-leimu",
@@ -262,6 +270,14 @@
     "url": "https://github.com/Jonius7/SteamUI-GoldenEra/archive/257ea45053b386397e482284b38c268fd61b73ce.tar.gz",
     "date": "2026-12-18T00:39:09Z",
     "hash": "sha256-3X18mi8LzOu6778vfIgxhSFB0Et1AhaY+5EtIvakg0Q="
+  },
+  {
+    "name": "the-real-xbox360-blades",
+    "version": "1e3e5a4a",
+    "homepage": "https://github.com/xaimesf/TheReal-Xbox360-Blades",
+    "url": "https://github.com/xaimesf/TheReal-Xbox360-Blades/archive/1e3e5a4a99cc84dc98cf7c15048620a96d5c9e6d.tar.gz",
+    "date": "2026-12-23T19:57:03Z",
+    "hash": "sha256-l183b7txYXzXG4eBB5qJWLfcNnorGSAvZW5li/4uO/o="
   },
   {
     "name": "threshold-miku-light",
