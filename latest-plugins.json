@@ -27,6 +27,15 @@
     "type": "star"
   },
   {
+    "name": "dotastats",
+    "version": "2.1.0",
+    "homepage": "https://github.com/BambooFury/Dota-Stats",
+    "url": "https://github.com/BambooFury/Dota-Stats/releases/download/2.1.0/dotastats.v2.1.0.zip",
+    "date": "2026-12-24T14:35:12Z",
+    "hash": "sha256-L5XqvtDRmkTFf+nYb0dIRoo567HkIl5/IGm7jIOcQ8M=",
+    "type": "zip"
+  },
+  {
     "name": "extendium",
     "version": "v2.0.5",
     "homepage": "https://github.com/BossSloth/Extendium",
@@ -37,11 +46,11 @@
   },
   {
     "name": "game-theme-song",
-    "version": "v2.4.2",
+    "version": "v2.5.0",
     "homepage": "https://github.com/BambooFury/Game-Theme-Song",
-    "url": "https://github.com/BambooFury/Game-Theme-Song/releases/download/v2.4.2/game-theme-song.star",
-    "date": "2026-12-19T17:28:37Z",
-    "hash": "sha256-47uZ/UzWiPruA0rJY12mXGalvQu3BDp0t2i8rF0JUn8=",
+    "url": "https://github.com/BambooFury/Game-Theme-Song/releases/download/v2.5.0/Game-Theme-Song.star",
+    "date": "2026-12-24T22:32:14Z",
+    "hash": "sha256-693k1cuXnnVMZZFtVZJuRyP3cFyO5q8E9aeN0lyo8J0=",
     "type": "star"
   },
   {
@@ -55,11 +64,11 @@
   },
   {
     "name": "hltb-millennium-plugin",
-    "version": "v2.3.0",
+    "version": "v2.3.1",
     "homepage": "https://github.com/jcdoll/hltb-millennium-plugin",
-    "url": "https://github.com/jcdoll/hltb-millennium-plugin/releases/download/v2.3.0/hltb-for-millennium-2.3.0.zip",
-    "date": "2026-11-29T22:48:54Z",
-    "hash": "sha256-ElHqQRqQ2e1gIjHLYGXFBY+wm4HDjQyOZ/oUIXvLtl0=",
+    "url": "https://github.com/jcdoll/hltb-millennium-plugin/releases/download/v2.3.1/hltb-for-millennium-2.3.1.zip",
+    "date": "2026-12-24T18:59:16Z",
+    "hash": "sha256-VmbaOOcG/W4tP6kMXRKd/0bVmX0MjMG+rvRy5kGHMDA=",
     "type": "zip"
   },
   {

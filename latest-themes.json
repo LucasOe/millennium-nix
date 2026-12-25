@@ -48,6 +48,14 @@
     "hash": "sha256-vATqXxwMSJwieLOpBvmKNN/bZxTtRLnu251OA8bW+PE="
   },
   {
+    "name": "catppuccin-millennium",
+    "version": "515b47c9",
+    "homepage": "https://github.com/yusufaf/catppuccin-millennium",
+    "url": "https://github.com/yusufaf/catppuccin-millennium/archive/515b47c9c866661068abfef78a26fafed3697f41.tar.gz",
+    "date": "2026-12-25T03:11:12Z",
+    "hash": "sha256-L2le09kkd3zyAe9JH9f+TZO3bAiXxKiRw/LqOouH8JI="
+  },
+  {
     "name": "classic-steam-library",
     "version": "7df3116c",
     "homepage": "https://github.com/eyedine2/Classic-Steam-Library",
@@ -57,19 +65,19 @@
   },
   {
     "name": "glass-dusk",
-    "version": "e8f62723",
+    "version": "5cf6a64e",
     "homepage": "https://github.com/Yareli0i/glass-dusk",
-    "url": "https://github.com/Yareli0i/glass-dusk/archive/e8f62723bb6ffbadec9ddd387e7a130b3ccdcc46.tar.gz",
-    "date": "2026-12-23T07:28:38Z",
-    "hash": "sha256-DVIS4JQPfe8sgZmq7scGKL8y3PYw2SyIf1Xf+LElSCk="
+    "url": "https://github.com/Yareli0i/glass-dusk/archive/5cf6a64e83126d1dcbee542de32b411d10dfa1dd.tar.gz",
+    "date": "2026-12-24T12:24:04Z",
+    "hash": "sha256-UCR9gSzcoMtyCADdz4rIaO/Zf12QS5+p3tpekAH2znU="
   },
   {
     "name": "graphite-steam",
-    "version": "fff37018",
+    "version": "e8f7e7c2",
     "homepage": "https://github.com/sluhtie/graphite-steam",
-    "url": "https://github.com/sluhtie/graphite-steam/archive/fff370187273a949611b532ee84d20d398e00fa4.tar.gz",
-    "date": "2026-12-23T15:27:06Z",
-    "hash": "sha256-48elF47MdQyHuFXDmDiIyYyJUnIBsv/2eq2IDbPPSso="
+    "url": "https://github.com/sluhtie/graphite-steam/archive/e8f7e7c204b51acf7a331ff1059bba7fc72cbcef.tar.gz",
+    "date": "2026-12-25T05:02:17Z",
+    "hash": "sha256-+TZ1jHGVVYQ/Kd8JWPF9vX57PGPkDNaEWJIcucuoshk="
   },
   {
     "name": "juxtematic",
@@ -169,11 +177,11 @@
   },
   {
     "name": "penumbra",
-    "version": "9f30f9d0",
+    "version": "90bc7c57",
     "homepage": "https://github.com/nonsonoAxel/Penumbra",
-    "url": "https://github.com/nonsonoAxel/Penumbra/archive/9f30f9d0151d3f10f91bb3a0b75da1b92ba949b4.tar.gz",
-    "date": "2026-12-23T21:18:44Z",
-    "hash": "sha256-zYA7O4WooJh+4VU8I2bHtW/yt5BRORTOAc5sED5XYr0="
+    "url": "https://github.com/nonsonoAxel/Penumbra/archive/90bc7c5757bef3d0aef42e68fff09635fcaad017.tar.gz",
+    "date": "2026-12-25T00:34:31Z",
+    "hash": "sha256-Bar6RhIPspDmUHjBF9GCkbxJFDZQwCx8AxyUHhN1Pfs="
   },
   {
     "name": "play-station-5-theme",
@@ -217,11 +225,11 @@
   },
   {
     "name": "steam-enhanced",
-    "version": "0cdb8d78",
+    "version": "fb547825",
     "homepage": "https://github.com/NVHT/Steam-Enhanced",
-    "url": "https://github.com/NVHT/Steam-Enhanced/archive/0cdb8d78d7759547f02b3deae9e9d05a992c283a.tar.gz",
-    "date": "2026-12-23T15:24:29Z",
-    "hash": "sha256-CEFknffEmWuzpxmgz7Y52hX9n6sFy04ctcFH4GitClI="
+    "url": "https://github.com/NVHT/Steam-Enhanced/archive/fb547825a485291802a4a7a37a608b386fc4d437.tar.gz",
+    "date": "2026-12-24T20:44:28Z",
+    "hash": "sha256-lWly9VX2H5/6MslAKfsHhEGf8yalCz4baxue/ygGk3Y="
   },
   {
     "name": "steam-leimu",
