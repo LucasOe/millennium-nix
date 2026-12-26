@@ -64,6 +64,14 @@
     "hash": "sha256-61xCqYUOrT+0ZUPxfwERJYTHVjZjHh3b5+i5bjtABxg="
   },
   {
+    "name": "drifter",
+    "version": "b68abccc",
+    "homepage": "https://github.com/Yesanith/drifter",
+    "url": "https://github.com/Yesanith/drifter/archive/b68abcccd9cf5c2c6e6854fabafcd64840c9efb0.tar.gz",
+    "date": "2026-12-25T13:12:07Z",
+    "hash": "sha256-GRPwiKAeqOZG2LKvCQ5VUoRg3Xwaa2HFSVWv+DG6dec="
+  },
+  {
     "name": "glass-dusk",
     "version": "5cf6a64e",
     "homepage": "https://github.com/Yareli0i/glass-dusk",
@@ -73,11 +81,11 @@
   },
   {
     "name": "graphite-steam",
-    "version": "e8f7e7c2",
+    "version": "3a416ed7",
     "homepage": "https://github.com/sluhtie/graphite-steam",
-    "url": "https://github.com/sluhtie/graphite-steam/archive/e8f7e7c204b51acf7a331ff1059bba7fc72cbcef.tar.gz",
-    "date": "2026-12-25T05:02:17Z",
-    "hash": "sha256-+TZ1jHGVVYQ/Kd8JWPF9vX57PGPkDNaEWJIcucuoshk="
+    "url": "https://github.com/sluhtie/graphite-steam/archive/3a416ed742cf98ae155bab639da5c85710ef70eb.tar.gz",
+    "date": "2026-12-25T14:27:22Z",
+    "hash": "sha256-fuz/Zrfn5m5stsKJnmc65vg/1hPRkH/e3wPf8alwbwY="
   },
   {
     "name": "juxtematic",
@@ -177,19 +185,19 @@
   },
   {
     "name": "penumbra",
-    "version": "90bc7c57",
+    "version": "b729db48",
     "homepage": "https://github.com/nonsonoAxel/Penumbra",
-    "url": "https://github.com/nonsonoAxel/Penumbra/archive/90bc7c5757bef3d0aef42e68fff09635fcaad017.tar.gz",
-    "date": "2026-12-25T00:34:31Z",
-    "hash": "sha256-Bar6RhIPspDmUHjBF9GCkbxJFDZQwCx8AxyUHhN1Pfs="
+    "url": "https://github.com/nonsonoAxel/Penumbra/archive/b729db488707367245590eb049a3762e627bf29a.tar.gz",
+    "date": "2026-12-25T22:58:03Z",
+    "hash": "sha256-8dFt07YHZxd9mMkDjgI2e1pb2V6CbW3vQ1E50Fmu/7k="
   },
   {
     "name": "play-station-5-theme",
-    "version": "7a3bb16d",
+    "version": "0351e945",
     "homepage": "https://github.com/Blackhagwag/PlayStation-5-Theme",
-    "url": "https://github.com/Blackhagwag/PlayStation-5-Theme/archive/7a3bb16d94c063d5a43a34708514977a4ce574fc.tar.gz",
-    "date": "2026-12-21T19:36:11Z",
-    "hash": "sha256-JYcJEAi/oAYuToUbsup0cNDb3oo+ZsfBRiRoEvN4cBo="
+    "url": "https://github.com/Blackhagwag/PlayStation-5-Theme/archive/0351e9456dec3409ce23e4591fbb32c9ae398be4.tar.gz",
+    "date": "2026-12-25T18:41:24Z",
+    "hash": "sha256-+TMSAxmBTLpp3gtTwsALsIqi96nwXvNGUNlZYo+3FBs="
   },
   {
     "name": "qol-toggles-steam",
@@ -225,11 +233,11 @@
   },
   {
     "name": "steam-enhanced",
-    "version": "fb547825",
+    "version": "764a377f",
     "homepage": "https://github.com/NVHT/Steam-Enhanced",
-    "url": "https://github.com/NVHT/Steam-Enhanced/archive/fb547825a485291802a4a7a37a608b386fc4d437.tar.gz",
-    "date": "2026-12-24T20:44:28Z",
-    "hash": "sha256-lWly9VX2H5/6MslAKfsHhEGf8yalCz4baxue/ygGk3Y="
+    "url": "https://github.com/NVHT/Steam-Enhanced/archive/764a377f9518a90664cfb68a532e8b6b7d9866c3.tar.gz",
+    "date": "2026-12-25T21:53:15Z",
+    "hash": "sha256-tuaW6CbEdH0gSCNB2l2RIzrvJhuarPbLYUBdP1ZTm78="
   },
   {
     "name": "steam-leimu",
@@ -281,19 +289,19 @@
   },
   {
     "name": "the-real-xbox360-blades",
-    "version": "1e3e5a4a",
+    "version": "365e2695",
     "homepage": "https://github.com/xaimesf/TheReal-Xbox360-Blades",
-    "url": "https://github.com/xaimesf/TheReal-Xbox360-Blades/archive/1e3e5a4a99cc84dc98cf7c15048620a96d5c9e6d.tar.gz",
-    "date": "2026-12-23T19:57:03Z",
-    "hash": "sha256-l183b7txYXzXG4eBB5qJWLfcNnorGSAvZW5li/4uO/o="
+    "url": "https://github.com/xaimesf/TheReal-Xbox360-Blades/archive/365e269500606bbea46afd100924c3118ba2bdb8.tar.gz",
+    "date": "2026-12-25T23:05:45Z",
+    "hash": "sha256-5YKT7CC06z032x1R2RsOhLGIHNrku3JwETM31p4ovDA="
   },
   {
     "name": "threshold-miku-light",
-    "version": "2478d287",
+    "version": "48292393",
     "homepage": "https://github.com/yingzeliangzi/Threshold-Miku-Light",
-    "url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/archive/2478d287656f67b5497f281feb3120882d973a47.tar.gz",
-    "date": "2026-12-22T04:50:25Z",
-    "hash": "sha256-OUCl9/wpeW0KW1gecvPm/jr9DjzQ9uo1I9PyipG68QM="
+    "url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/archive/482923939b8ddb5557d5fbc06bcb71cd878127ed.tar.gz",
+    "date": "2026-12-25T07:53:27Z",
+    "hash": "sha256-z1+Twxg9H/yyJl0ObMmF/3jL16UXZe+V3KKCMsX/oBQ="
   },
   {
     "name": "tsukushi-aria-theme",
