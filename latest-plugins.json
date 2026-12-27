@@ -55,11 +55,11 @@
   },
   {
     "name": "gratitude",
-    "version": "v1.4.3",
+    "version": "v1.5.1",
     "homepage": "https://github.com/BlythT/Gratitude-Millennium-Plugin",
-    "url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.4.3/gratitude-for-millenium-v1.4.3.zip",
-    "date": "2026-12-19T22:21:50Z",
-    "hash": "sha256-dZbE04hyaebE1jYbXZ3IuAbIl7i1JEWDhRXL+NmH+hs=",
+    "url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.5.1/gratitude-for-millenium-v1.5.1.zip",
+    "date": "2026-12-27T01:12:04Z",
+    "hash": "sha256-PqIL2BCymdG1fjJCX4jIdPMJM2hw0HbqXge6eklcNH4=",
     "type": "zip"
   },
   {
