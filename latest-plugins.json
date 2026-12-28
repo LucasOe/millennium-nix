@@ -1,11 +1,11 @@
 [
   {
     "name": "achievement-groups",
-    "version": "v2.1.1",
+    "version": "v2.2.0",
     "homepage": "https://github.com/BossSloth/SteamHunter-plugin",
-    "url": "https://github.com/BossSloth/SteamHunter-plugin/releases/download/v2.1.1/Achievement-Groups-plugin-2.1.1.zip",
-    "date": "2026-10-16T21:27:52Z",
-    "hash": "sha256-zfnsny+hnCq3ajLOe8j6xQ5BN8MDC2rqW5YuG/FOb18=",
+    "url": "https://github.com/BossSloth/SteamHunter-plugin/releases/download/v2.2.0/Achievement-Groups-plugin-2.2.0.zip",
+    "date": "2026-12-27T19:14:20Z",
+    "hash": "sha256-kTdjepA7jAt9yO3YYkEIptW5sl6hLPCzdjkHE/gTOMk=",
     "type": "zip"
   },
   {
