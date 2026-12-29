@@ -73,11 +73,11 @@
   },
   {
     "name": "drifter",
-    "version": "30abea25",
+    "version": "9d4e8445",
     "homepage": "https://github.com/Yesanith/drifter",
-    "url": "https://github.com/Yesanith/drifter/archive/30abea250a8404da14759b397ab3c4c131faf93f.tar.gz",
-    "date": "2026-12-27T19:02:57Z",
-    "hash": "sha256-WrROHBxfVVjIUn/AzJghfe4sduVRmoah9XajZpBmptk="
+    "url": "https://github.com/Yesanith/drifter/archive/9d4e8445f09952d99086d9383aaf792aaf9d4ada.tar.gz",
+    "date": "2026-12-28T08:00:34Z",
+    "hash": "sha256-ol1KVRO5hElRk21KF9KBTZJoZDdiLtSzJ4IwGpaJfLE="
   },
   {
     "name": "glass-dusk",
@@ -89,11 +89,11 @@
   },
   {
     "name": "graphite-steam",
-    "version": "a7a40731",
+    "version": "f40b132d",
     "homepage": "https://github.com/sluhtie/graphite-steam",
-    "url": "https://github.com/sluhtie/graphite-steam/archive/a7a40731d11be456c941682a3654d9319d8ff4f1.tar.gz",
-    "date": "2026-12-28T03:36:14Z",
-    "hash": "sha256-+nmm3oZA4WYYKGlSd/gUsdNoHost2/NSHSTogcLh/e0="
+    "url": "https://github.com/sluhtie/graphite-steam/archive/f40b132ddd3861e7d6436970bf616b2210abe9eb.tar.gz",
+    "date": "2026-12-28T11:19:10Z",
+    "hash": "sha256-dZjsYe87Tty6N8bRVAKb6QKgylFf6Hky+wfOzDWJVDc="
   },
   {
     "name": "juxtematic",
@@ -241,11 +241,11 @@
   },
   {
     "name": "steam-enhanced",
-    "version": "19b043d8",
+    "version": "6572f16f",
     "homepage": "https://github.com/NVHT/Steam-Enhanced",
-    "url": "https://github.com/NVHT/Steam-Enhanced/archive/19b043d85c803c9d33fd9240ad392f09ed399e11.tar.gz",
-    "date": "2026-12-28T00:56:29Z",
-    "hash": "sha256-xwE6J90HmQzStMcFbrQjndQ3jTDBOKzFKUTDPvl9hAk="
+    "url": "https://github.com/NVHT/Steam-Enhanced/archive/6572f16fda72b0fee3e1fe72c1633f18170b63dd.tar.gz",
+    "date": "2026-12-29T05:30:39Z",
+    "hash": "sha256-SYRSHaM1MOidwEAXWqJG0LWI6qqLpx6oMlOAPeBUt3k="
   },
   {
     "name": "steam-leimu",
@@ -289,19 +289,19 @@
   },
   {
     "name": "the-real-xbox360-blades",
-    "version": "365e2695",
+    "version": "773ebb46",
     "homepage": "https://github.com/xaimesf/TheReal-Xbox360-Blades",
-    "url": "https://github.com/xaimesf/TheReal-Xbox360-Blades/archive/365e269500606bbea46afd100924c3118ba2bdb8.tar.gz",
-    "date": "2026-12-25T23:05:45Z",
-    "hash": "sha256-5YKT7CC06z032x1R2RsOhLGIHNrku3JwETM31p4ovDA="
+    "url": "https://github.com/xaimesf/TheReal-Xbox360-Blades/archive/773ebb4619c7d928c8678018e20c847502333648.tar.gz",
+    "date": "2026-12-28T18:38:42Z",
+    "hash": "sha256-BVJr+Ov7vGRrfcyQsTwZW/Z6vFUpuEFRmnOz39wabLU="
   },
   {
     "name": "threshold-miku-light",
-    "version": "48292393",
+    "version": "c4f71531",
     "homepage": "https://github.com/yingzeliangzi/Threshold-Miku-Light",
-    "url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/archive/482923939b8ddb5557d5fbc06bcb71cd878127ed.tar.gz",
-    "date": "2026-12-25T07:53:27Z",
-    "hash": "sha256-z1+Twxg9H/yyJl0ObMmF/3jL16UXZe+V3KKCMsX/oBQ="
+    "url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/archive/c4f715315703ca444e133fa7c6a045deb0a02bae.tar.gz",
+    "date": "2026-12-29T05:45:13Z",
+    "hash": "sha256-NKRe9vBtHpuYJpqSWFNhHfcXzE0/8oVbXBNQ8uN1OTw="
   },
   {
     "name": "tsukushi-aria-theme",
