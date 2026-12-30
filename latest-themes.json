@@ -65,27 +65,27 @@
   },
   {
     "name": "cristal",
-    "version": "6e0ab167",
+    "version": "9bb51861",
     "homepage": "https://github.com/Bythron/Cristal",
-    "url": "https://github.com/Bythron/Cristal/archive/6e0ab167f0718eaf0834bb10168ab6d33aa01a8c.tar.gz",
-    "date": "2026-12-27T20:56:59Z",
-    "hash": "sha256-iBOnjD8wVB4Ag7PHl0Wa/uaPBEuKtjkvdY7UmpALlsI="
+    "url": "https://github.com/Bythron/Cristal/archive/9bb518614ae5f0f83ec8198f7c36c468ca23ccd4.tar.gz",
+    "date": "2026-12-29T19:33:43Z",
+    "hash": "sha256-MjiI2R3bg6bLDeILGwMgT/8pgVhZbhHyISWa8eGxe5Q="
   },
   {
     "name": "drifter",
-    "version": "9d4e8445",
+    "version": "4faa8a16",
     "homepage": "https://github.com/Yesanith/drifter",
-    "url": "https://github.com/Yesanith/drifter/archive/9d4e8445f09952d99086d9383aaf792aaf9d4ada.tar.gz",
-    "date": "2026-12-28T08:00:34Z",
-    "hash": "sha256-ol1KVRO5hElRk21KF9KBTZJoZDdiLtSzJ4IwGpaJfLE="
+    "url": "https://github.com/Yesanith/drifter/archive/4faa8a1657351c3f46ab34f01c1a7bccdd588730.tar.gz",
+    "date": "2026-12-29T20:44:54Z",
+    "hash": "sha256-ueu9u83hr+0vZqJPlOGcBFwOfKqB5moXprZfqSsQahE="
   },
   {
     "name": "glass-dusk",
-    "version": "761863c7",
+    "version": "5f4c705d",
     "homepage": "https://github.com/Yareli0i/glass-dusk",
-    "url": "https://github.com/Yareli0i/glass-dusk/archive/761863c774e4bbb4aaefc11f016937b6c74b3202.tar.gz",
-    "date": "2026-12-27T14:27:20Z",
-    "hash": "sha256-55cYCOlrjLKfE3ZklZBewNaik0RK8QiQnmhPmSeh4BE="
+    "url": "https://github.com/Yareli0i/glass-dusk/archive/5f4c705d3ac9cbb65a54229237bd558a30741222.tar.gz",
+    "date": "2026-12-29T07:56:37Z",
+    "hash": "sha256-Ap/6shaOh/YkztpvyCjfsw/bNhdqxXJSvMKQ7eheDQU="
   },
   {
     "name": "graphite-steam",
@@ -121,19 +121,19 @@
   },
   {
     "name": "lumina",
-    "version": "02023808",
+    "version": "f32a1cf9",
     "homepage": "https://github.com/Fisnetia/lumina",
-    "url": "https://github.com/Fisnetia/lumina/archive/02023808a358c190ea9863071bbb51a9bdbebd67.tar.gz",
-    "date": "2026-12-27T18:23:09Z",
-    "hash": "sha256-FiDTe10aVrn+/WBMzoVrv0Zz389+Put/Nye53Ld76KU="
+    "url": "https://github.com/Fisnetia/lumina/archive/f32a1cf9d23a5c120830c4c475de5d8d41e8269c.tar.gz",
+    "date": "2026-12-29T17:34:51Z",
+    "hash": "sha256-Z8TVlbYuEE9ADl3+XFbQb4Gn94GwMLpXXNJqrm2w798="
   },
   {
     "name": "material-theme",
-    "version": "806e1fa9",
+    "version": "53334a70",
     "homepage": "https://github.com/kuska1/Material-Theme",
-    "url": "https://github.com/kuska1/Material-Theme/archive/806e1fa9bff5cd4342e9a28bad38dac00d3aa101.tar.gz",
-    "date": "2026-12-27T19:10:16Z",
-    "hash": "sha256-6hMPymgDcqvM7VECjE6YW50UsesFHZKY9mRqpdlAmxI="
+    "url": "https://github.com/kuska1/Material-Theme/archive/53334a702b537686fe21ceb40cb27ac040dfd6c4.tar.gz",
+    "date": "2026-12-29T16:13:27Z",
+    "hash": "sha256-Yb79RsgzzdSsMY1P7nNET5lZXqtEBVj9vkx9VoIe2E4="
   },
   {
     "name": "metro-steam",
@@ -161,11 +161,11 @@
   },
   {
     "name": "neon-in-the-woods",
-    "version": "a97cc2f1",
+    "version": "a36e585e",
     "homepage": "https://github.com/NotKuromi/NeonInTheWoods",
-    "url": "https://github.com/NotKuromi/NeonInTheWoods/archive/a97cc2f17203d8f41b4e64c32a0aa64307881500.tar.gz",
-    "date": "2026-12-18T00:05:27Z",
-    "hash": "sha256-e50jZVy9tXPxMxN+2PZuVDhIQTDrQ3OULVEYRgzBZcA="
+    "url": "https://github.com/NotKuromi/NeonInTheWoods/archive/a36e585eb87e8af2a76ae978a0547b25b0b68433.tar.gz",
+    "date": "2026-12-29T11:31:42Z",
+    "hash": "sha256-mr/IgEiUPK+WKckbSljptoaK/ct/i/iaO3woqfbN14Y="
   },
   {
     "name": "nevko-ui",
@@ -233,19 +233,19 @@
   },
   {
     "name": "steam-classic-vgui",
-    "version": "4650061c",
+    "version": "9ea34d12",
     "homepage": "https://github.com/MattFor/steam-classic-vgui",
-    "url": "https://github.com/MattFor/steam-classic-vgui/archive/4650061c6994ac95e4c3acd53e3fcb0447e2564b.tar.gz",
-    "date": "2026-12-26T17:15:16Z",
-    "hash": "sha256-nZW6xeFT7xOVQwhdipveC2ecrK6121DrBv/8amboY/U="
+    "url": "https://github.com/MattFor/steam-classic-vgui/archive/9ea34d126c1f4c1aeb4f7dd47c149f050b433225.tar.gz",
+    "date": "2026-12-29T22:16:28Z",
+    "hash": "sha256-CBU8kFzIMEzOfojvirCuqaibcoAbcPJpMb+JrkuPG0A="
   },
   {
     "name": "steam-enhanced",
-    "version": "6572f16f",
+    "version": "98f7c54c",
     "homepage": "https://github.com/NVHT/Steam-Enhanced",
-    "url": "https://github.com/NVHT/Steam-Enhanced/archive/6572f16fda72b0fee3e1fe72c1633f18170b63dd.tar.gz",
-    "date": "2026-12-29T05:30:39Z",
-    "hash": "sha256-SYRSHaM1MOidwEAXWqJG0LWI6qqLpx6oMlOAPeBUt3k="
+    "url": "https://github.com/NVHT/Steam-Enhanced/archive/98f7c54c52dd070327ac06c9f6d99cac90cb22f2.tar.gz",
+    "date": "2026-12-30T03:48:38Z",
+    "hash": "sha256-Gx3t4vJKznC6ew9HHY5B815Omaw467zOUg0gazkQqTM="
   },
   {
     "name": "steam-leimu",
