@@ -121,19 +121,19 @@
   },
   {
     "name": "lumina",
-    "version": "f32a1cf9",
+    "version": "bbf88dcf",
     "homepage": "https://github.com/Fisnetia/lumina",
-    "url": "https://github.com/Fisnetia/lumina/archive/f32a1cf9d23a5c120830c4c475de5d8d41e8269c.tar.gz",
-    "date": "2026-12-29T17:34:51Z",
-    "hash": "sha256-Z8TVlbYuEE9ADl3+XFbQb4Gn94GwMLpXXNJqrm2w798="
+    "url": "https://github.com/Fisnetia/lumina/archive/bbf88dcfd2e2ffcb6b4ddb65160585ecc0527e83.tar.gz",
+    "date": "2026-12-30T18:50:42Z",
+    "hash": "sha256-qPkyBDQRbE1yD5YQKwouRxLOnTwqp/v0XsaAyQ/XfvU="
   },
   {
     "name": "material-theme",
-    "version": "53334a70",
+    "version": "e6800b9f",
     "homepage": "https://github.com/kuska1/Material-Theme",
-    "url": "https://github.com/kuska1/Material-Theme/archive/53334a702b537686fe21ceb40cb27ac040dfd6c4.tar.gz",
-    "date": "2026-12-29T16:13:27Z",
-    "hash": "sha256-Yb79RsgzzdSsMY1P7nNET5lZXqtEBVj9vkx9VoIe2E4="
+    "url": "https://github.com/kuska1/Material-Theme/archive/e6800b9f4e95252e3ff94562e11e7c4d4f63df52.tar.gz",
+    "date": "2026-12-30T18:32:30Z",
+    "hash": "sha256-7v9sOMWaUtsLyAFkcMOTfLzBRTRjbcHoBXbBMzH2qZs="
   },
   {
     "name": "metro-steam",
@@ -161,11 +161,11 @@
   },
   {
     "name": "neon-in-the-woods",
-    "version": "a36e585e",
+    "version": "f3a0aade",
     "homepage": "https://github.com/NotKuromi/NeonInTheWoods",
-    "url": "https://github.com/NotKuromi/NeonInTheWoods/archive/a36e585eb87e8af2a76ae978a0547b25b0b68433.tar.gz",
-    "date": "2026-12-29T11:31:42Z",
-    "hash": "sha256-mr/IgEiUPK+WKckbSljptoaK/ct/i/iaO3woqfbN14Y="
+    "url": "https://github.com/NotKuromi/NeonInTheWoods/archive/f3a0aade2dc78ed6ac74fd0fed786880bc1d154a.tar.gz",
+    "date": "2026-12-30T15:31:02Z",
+    "hash": "sha256-0K9/hAuR3GRgWe2yPX1bOEZGbUIWBVRa3F++Ngob4V4="
   },
   {
     "name": "nevko-ui",
@@ -233,19 +233,19 @@
   },
   {
     "name": "steam-classic-vgui",
-    "version": "9ea34d12",
+    "version": "f85d7a44",
     "homepage": "https://github.com/MattFor/steam-classic-vgui",
-    "url": "https://github.com/MattFor/steam-classic-vgui/archive/9ea34d126c1f4c1aeb4f7dd47c149f050b433225.tar.gz",
-    "date": "2026-12-29T22:16:28Z",
-    "hash": "sha256-CBU8kFzIMEzOfojvirCuqaibcoAbcPJpMb+JrkuPG0A="
+    "url": "https://github.com/MattFor/steam-classic-vgui/archive/f85d7a4491394ff3fc9aa7b69afc2ec52ffa0695.tar.gz",
+    "date": "2026-12-30T16:18:52Z",
+    "hash": "sha256-M4Xh0gHuJzfVtJ03/dS+x1uWLH0Cjamc6ynN+wOiesI="
   },
   {
     "name": "steam-enhanced",
-    "version": "98f7c54c",
+    "version": "00eeee70",
     "homepage": "https://github.com/NVHT/Steam-Enhanced",
-    "url": "https://github.com/NVHT/Steam-Enhanced/archive/98f7c54c52dd070327ac06c9f6d99cac90cb22f2.tar.gz",
-    "date": "2026-12-30T03:48:38Z",
-    "hash": "sha256-Gx3t4vJKznC6ew9HHY5B815Omaw467zOUg0gazkQqTM="
+    "url": "https://github.com/NVHT/Steam-Enhanced/archive/00eeee70b0dd86c311d1499a84457d0d56f3083e.tar.gz",
+    "date": "2026-12-30T10:08:43Z",
+    "hash": "sha256-OCL9RU/opwlcD30BvwmLZCenqkirfAxnvPPCAbOgwqU="
   },
   {
     "name": "steam-leimu",
@@ -257,11 +257,11 @@
   },
   {
     "name": "steam-oled",
-    "version": "cd0341a9",
+    "version": "aa985e14",
     "homepage": "https://github.com/FalconFo/steam-oled",
-    "url": "https://github.com/FalconFo/steam-oled/archive/cd0341a92545e289c2b1e233f92a554cca16af03.tar.gz",
-    "date": "2026-12-19T12:42:41Z",
-    "hash": "sha256-OUiDIGuueohq4glJDbp0O8Vh8x8/AV5T1vV+EWzDwcA="
+    "url": "https://github.com/FalconFo/steam-oled/archive/aa985e143d17f4ea21e5797516c577933c70dbc4.tar.gz",
+    "date": "2026-12-30T23:17:33Z",
+    "hash": "sha256-spZPxeVr3QYJ7kOkKC8OV83fUou5LpLavBe3TcBhRWc="
   },
   {
     "name": "steam-rice",

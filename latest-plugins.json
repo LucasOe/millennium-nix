@@ -9,6 +9,24 @@
     "type": "zip"
   },
   {
+    "name": "achievement-translator",
+    "version": "1.3.0",
+    "homepage": "https://github.com/SaiyajinK/Achievement-Translator-for-Steam",
+    "url": "https://github.com/SaiyajinK/Achievement-Translator-for-Steam/releases/download/1.3.0/Achievement-Translator-for-Steam-v1.3.0.zip",
+    "date": "2026-12-27T14:32:39Z",
+    "hash": "sha256-T86QuivPRuQsZQwwoejkogRt66FSgmRuro6XXoWipU8=",
+    "type": "zip"
+  },
+  {
+    "name": "brew-hub",
+    "version": "1.3.2",
+    "homepage": "https://github.com/madmaxgrey/BrewHub",
+    "url": "https://github.com/madmaxgrey/BrewHub/releases/download/1.3.2/brew-hub.star",
+    "date": "2026-12-27T15:39:39Z",
+    "hash": "sha256-ROZ5gvg5VUUdJIp3RmTEx667gTGnaR3KhZSk5BtWhLg=",
+    "type": "star"
+  },
+  {
     "name": "csstats-extension",
     "version": "v1.1.3",
     "homepage": "https://github.com/TOR968/csstats-extension",
@@ -55,11 +73,11 @@
   },
   {
     "name": "gratitude",
-    "version": "v1.5.1",
+    "version": "v1.6.0",
     "homepage": "https://github.com/BlythT/Gratitude-Millennium-Plugin",
-    "url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.5.1/gratitude-for-millenium-v1.5.1.zip",
-    "date": "2026-12-27T01:12:04Z",
-    "hash": "sha256-PqIL2BCymdG1fjJCX4jIdPMJM2hw0HbqXge6eklcNH4=",
+    "url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.6.0/gratitude-for-millenium-v1.6.0.zip",
+    "date": "2026-12-31T01:32:32Z",
+    "hash": "sha256-uS6vX8Wgzr0dxsdw6IiPMTv6N2sqXNQ0rTXR0JXEvqU=",
     "type": "zip"
   },
   {
