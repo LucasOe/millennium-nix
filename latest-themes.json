@@ -73,19 +73,19 @@
   },
   {
     "name": "drifter",
-    "version": "4faa8a16",
+    "version": "1c590094",
     "homepage": "https://github.com/Yesanith/drifter",
-    "url": "https://github.com/Yesanith/drifter/archive/4faa8a1657351c3f46ab34f01c1a7bccdd588730.tar.gz",
-    "date": "2026-12-29T20:44:54Z",
-    "hash": "sha256-ueu9u83hr+0vZqJPlOGcBFwOfKqB5moXprZfqSsQahE="
+    "url": "https://github.com/Yesanith/drifter/archive/1c5900943627039ed905cca6b65b963ac6c7c193.tar.gz",
+    "date": "2026-12-31T17:51:32Z",
+    "hash": "sha256-msHAWWYMbC5kYMQ8cg4lKDP1UsBYZ9OZXaRsXOhAiLw="
   },
   {
     "name": "glass-dusk",
-    "version": "5f4c705d",
+    "version": "558f2800",
     "homepage": "https://github.com/Yareli0i/glass-dusk",
-    "url": "https://github.com/Yareli0i/glass-dusk/archive/5f4c705d3ac9cbb65a54229237bd558a30741222.tar.gz",
-    "date": "2026-12-29T07:56:37Z",
-    "hash": "sha256-Ap/6shaOh/YkztpvyCjfsw/bNhdqxXJSvMKQ7eheDQU="
+    "url": "https://github.com/Yareli0i/glass-dusk/archive/558f2800cc8585348375be9cd3ef3df15bcc4435.tar.gz",
+    "date": "2026-12-31T21:19:55Z",
+    "hash": "sha256-WWDgUoZRcz+jwFWfFz0/UeV+dgYmrouvuYj0e760NFk="
   },
   {
     "name": "graphite-steam",
@@ -121,11 +121,11 @@
   },
   {
     "name": "lumina",
-    "version": "bbf88dcf",
+    "version": "8866ea16",
     "homepage": "https://github.com/Fisnetia/lumina",
-    "url": "https://github.com/Fisnetia/lumina/archive/bbf88dcfd2e2ffcb6b4ddb65160585ecc0527e83.tar.gz",
-    "date": "2026-12-30T18:50:42Z",
-    "hash": "sha256-qPkyBDQRbE1yD5YQKwouRxLOnTwqp/v0XsaAyQ/XfvU="
+    "url": "https://github.com/Fisnetia/lumina/archive/8866ea16cd12af30572c93ae3fe7df8b9f51a7dc.tar.gz",
+    "date": "2026-12-31T20:08:33Z",
+    "hash": "sha256-JNQ1rdiNR1et0G8Z6sxS0f1oGiBjNn+ftg5DM0T3kgw="
   },
   {
     "name": "material-theme",
@@ -137,11 +137,11 @@
   },
   {
     "name": "metro-steam",
-    "version": "5c7d71b3",
+    "version": "dc2d27fa",
     "homepage": "https://github.com/RoseTheFlower/MetroSteam",
-    "url": "https://github.com/RoseTheFlower/MetroSteam/archive/5c7d71b31d2610565c724b2246866158e5ae6ba9.tar.gz",
-    "date": "2026-12-21T07:18:41Z",
-    "hash": "sha256-0lys8kXjAHcW5nO42+EWvebN1CoH4ae/r+b+dLOoMoA="
+    "url": "https://github.com/RoseTheFlower/MetroSteam/archive/dc2d27fa640808f5012576f0c286fd745ea7b0f1.tar.gz",
+    "date": "2027-01-01T04:01:21Z",
+    "hash": "sha256-xZkGZfVqLcC1bQunGoqTqo6XOKhyBKCUCHEjoO4YElU="
   },
   {
     "name": "minimal-dark-for-steam",
@@ -169,11 +169,11 @@
   },
   {
     "name": "nevko-ui",
-    "version": "47733c96",
+    "version": "72a68551",
     "homepage": "https://github.com/dotFelixan/NEVKO-UI",
-    "url": "https://github.com/dotFelixan/NEVKO-UI/archive/47733c96cb6c0c3281c1d2e9b3c33ef3aa70b8e3.tar.gz",
-    "date": "2026-10-20T15:19:34Z",
-    "hash": "sha256-mPIrAI2Tz/ZzpbfkoNyUByYFU4xC8dJqnW/fIfY4d9s="
+    "url": "https://github.com/dotFelixan/NEVKO-UI/archive/72a68551801cb590a3604c88f34dc7613e9e8e4c.tar.gz",
+    "date": "2026-12-31T07:32:29Z",
+    "hash": "sha256-EpWqfg8aUBMqWGD6HQusx6RN2JsEJd4+lNSeMggSLAo="
   },
   {
     "name": "no-more-whats-new",
@@ -233,11 +233,11 @@
   },
   {
     "name": "steam-classic-vgui",
-    "version": "f85d7a44",
+    "version": "d8a71935",
     "homepage": "https://github.com/MattFor/steam-classic-vgui",
-    "url": "https://github.com/MattFor/steam-classic-vgui/archive/f85d7a4491394ff3fc9aa7b69afc2ec52ffa0695.tar.gz",
-    "date": "2026-12-30T16:18:52Z",
-    "hash": "sha256-M4Xh0gHuJzfVtJ03/dS+x1uWLH0Cjamc6ynN+wOiesI="
+    "url": "https://github.com/MattFor/steam-classic-vgui/archive/d8a7193572a26095606f5f8d81fa988108fbd4ce.tar.gz",
+    "date": "2026-12-31T22:27:25Z",
+    "hash": "sha256-xNT8flmdfQyQPRC9lJRL4lbg9v1BKAgtHwPM7pTkoPw="
   },
   {
     "name": "steam-enhanced",
