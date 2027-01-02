@@ -54,6 +54,15 @@
     "type": "zip"
   },
   {
+    "name": "easy-restart-reload-for-steam",
+    "version": "1.8",
+    "homepage": "https://github.com/SaiyajinK/Easy-Restart-Reload-for-Steam",
+    "url": "https://github.com/SaiyajinK/Easy-Restart-Reload-for-Steam/releases/download/1.8/easy-restart-reload-for-steam-180.star",
+    "date": "2027-01-01T16:28:03Z",
+    "hash": "sha256-st4QPoWRSjgqcrKc26o1BTcYC5JLJevMfyGwkeOn4j8=",
+    "type": "star"
+  },
+  {
     "name": "extendium",
     "version": "v2.0.5",
     "homepage": "https://github.com/BossSloth/Extendium",
